@@ -1,0 +1,161 @@
+{
+  "comparisons": {
+    "combined_routes_and_reserve": {
+      "baseline": {
+        "case": "long_reserve",
+        "policy": "fixed"
+      },
+      "blocks": [
+        {
+          "committed_hours": 2290.082692236726,
+          "gross_benefit": 315945.4999246338,
+          "index": 300,
+          "net_benefit": 311365.3345401604,
+          "released_hours": 381.68044870612096,
+          "used_hours": 327.6915993886302
+        },
+        {
+          "committed_hours": 2075.9801241461914,
+          "gross_benefit": 334309.0710198343,
+          "index": 301,
+          "net_benefit": 330157.11077154195,
+          "released_hours": 345.9966873576986,
+          "used_hours": 314.0378153249265
+        },
+        {
+          "committed_hours": 2495.2737881487196,
+          "gross_benefit": 346385.5104768056,
+          "index": 302,
+          "net_benefit": 341394.9629005082,
+          "released_hours": 415.8789646914533,
+          "used_hours": 398.3142943527148
+        },
+        {
+          "committed_hours": 2173.212608683737,
+          "gross_benefit": 323729.9785338377,
+          "index": 303,
+          "net_benefit": 319383.55331647024,
+          "released_hours": 362.20210144728946,
+          "used_hours": 324.1509683498122
+        },
+        {
+          "committed_hours": 2056.043803452454,
+          "gross_benefit": 330987.15503484185,
+          "index": 304,
+          "net_benefit": 326875.06742793694,
+          "released_hours": 342.67396724207566,
+          "used_hours": 303.48860708238203
+        },
+        {
+          "committed_hours": 2126.059573912571,
+          "gross_benefit": 316149.697658721,
+          "index": 305,
+          "net_benefit": 311897.57851089584,
+          "released_hours": 354.34326231876184,
+          "used_hours": 338.4572196236048
+        },
+        {
+          "committed_hours": 2266.6993387605776,
+          "gross_benefit": 348575.5339734538,
+          "index": 306,
+          "net_benefit": 344042.13529593265,
+          "released_hours": 377.78322312676295,
+          "used_hours": 348.149366555844
+        },
+        {
+          "committed_hours": 2190.5226733660857,
+          "gross_benefit": 309268.2823361437,
+          "index": 307,
+          "net_benefit": 304887.2369894115,
+          "released_hours": 365.0871122276809,
+          "used_hours": 339.163085983416
+        }
+      ],
+      "mean_of_ratios_brl_per_hour": 148.92877177223576,
+      "ratio_of_totals_brl_per_hour": 148.54415276637494,
+      "treatment": {
+        "case": "long_reserve",
+        "policy": "flexible"
+      }
+    },
+    "incremental_reserve": {
+      "baseline": {
+        "case": "long_callable",
+        "policy": "flexible"
+      },
+      "blocks": [
+        {
+          "committed_hours": 2290.082692236726,
+          "gross_benefit": 93815.7981706282,
+          "index": 300,
+          "net_benefit": 89235.63278615475,
+          "released_hours": 381.68044870612096,
+          "used_hours": 327.6915993886302
+        },
+        {
+          "committed_hours": 2075.9801241461914,
+          "gross_benefit": 91262.25234051463,
+          "index": 301,
+          "net_benefit": 87110.29209222225,
+          "released_hours": 345.9966873576986,
+          "used_hours": 314.0378153249265
+        },
+        {
+          "committed_hours": 2495.2737881487196,
+          "gross_benefit": 115869.05639164559,
+          "index": 302,
+          "net_benefit": 110878.50881534815,
+          "released_hours": 415.8789646914533,
+          "used_hours": 398.3142943527148
+        },
+        {
+          "committed_hours": 2173.212608683737,
+          "gross_benefit": 91310.20950465254,
+          "index": 303,
+          "net_benefit": 86963.78428728506,
+          "released_hours": 362.20210144728946,
+          "used_hours": 324.1509683498122
+        },
+        {
+          "committed_hours": 2056.043803452454,
+          "gross_benefit": 90661.34890923824,
+          "index": 304,
+          "net_benefit": 86549.26130233333,
+          "released_hours": 342.67396724207566,
+          "used_hours": 303.48860708238203
+        },
+        {
+          "committed_hours": 2126.059573912571,
+          "gross_benefit": 90553.90490864086,
+          "index": 305,
+          "net_benefit": 86301.78576081572,
+          "released_hours": 354.34326231876184,
+          "used_hours": 338.4572196236048
+        },
+        {
+          "committed_hours": 2266.6993387605776,
+          "gross_benefit": 112706.96740484447,
+          "index": 306,
+          "net_benefit": 108173.56872732332,
+          "released_hours": 377.78322312676295,
+          "used_hours": 348.149366555844
+        },
+        {
+          "committed_hours": 2190.5226733660857,
+          "gross_benefit": 98084.82808300518,
+          "index": 307,
+          "net_benefit": 93703.78273627302,
+          "released_hours": 365.0871122276809,
+          "used_hours": 339.163085983416
+        }
+      ],
+      "mean_of_ratios_brl_per_hour": 44.32075839874959,
+      "ratio_of_totals_brl_per_hour": 44.3742180672169,
+      "treatment": {
+        "case": "long_reserve",
+        "policy": "flexible"
+      }
+    }
+  },
+  "scope": "paired development, frozen actions; gross of the standby fee"
+}

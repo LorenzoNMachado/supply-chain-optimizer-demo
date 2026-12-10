@@ -1,0 +1,14 @@
+# Deterministic benchmark lock for CPython 3.13.7 on Windows and Linux.
+pip==26.3
+setuptools==84.2.1
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+python-dateutil==4.0.0
+tzdata==2026.6
+pytest==9.2.0
+colorama==0.4.6; sys_platform == "win32"
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.0

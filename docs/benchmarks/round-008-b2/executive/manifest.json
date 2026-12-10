@@ -1,0 +1,320 @@
+{
+  "archived_context": {
+    "historical": "one correlated historical path with simulated factory parameters",
+    "oracle": "154 time limits; archived qualified numeric bounds only",
+    "release_checks": "See the 008-B.2 PR head for Windows and Linux CI",
+    "retail_attribution": "Daqing Chen, Online Retail II, UCI, CC BY 4.0",
+    "retail_source": "https://doi.org/10.24432/C5CG6D",
+    "synthetic_confirmation": "77 independent episodes per scenario, exact 006-B.2 bytes"
+  },
+  "assets": {
+    "confirmatory-information.csv": "2f6e3cd590eb3560d0c799ba50a1c1a0822eafc27e8cf7224605106fe1e451d1",
+    "confirmatory-primary.csv": "99ada3203686eb4f3612a9b89c3515fd0ac5e09af2d911bcb82e1e3a53fb9577",
+    "episodes.csv": "909a9f21b8d0d0174aeba95408c98ff97363017daca697933a5589df69757804",
+    "frontier.csv": "3d03f7648d6712046fff6e0314899694bab8220fab3f2d5ba262500f9a312217",
+    "historical-economics.csv": "612cf548baec38bbcb2cc84a787bfd06d1c88a29d9ddcd2a1f8264df7d187893",
+    "incremental.csv": "1f36d6e6c8ad53e38c3794318b1bacd64cc0c291a3f17fa08e00637dce7395a8",
+    "pairs.csv": "e72112ad0570e2d7ee5094d91722e5f08de1c792b585b9d9d6fb1aaf8168d16d",
+    "segments.csv": "d01ad71cf8b93bb6354bc2f3e9135a4e99acd9a3afdf8931218193d85d4fcc2b",
+    "sensitivity.csv": "11aaf1e7046eac7c324079046653ff981a40c30e3262382de66ae54f4f366f43",
+    "summary.csv": "87ea25072135defe332c2e7167824666da087e852340fc9654219e761a147ef4"
+  },
+  "coverage": {
+    "cases": 12,
+    "episodes": 192,
+    "indices": 8,
+    "pairs": 96,
+    "segments": 5640
+  },
+  "filters": {
+    "axis": [
+      "lane",
+      "plant",
+      "dc",
+      "sku",
+      "week_plant",
+      "week_dc"
+    ],
+    "case": [
+      "normal_single",
+      "normal_full",
+      "half_outage_single",
+      "full_outage_single",
+      "long_full",
+      "long_ablation",
+      "long_callable",
+      "long_reserve",
+      "long_premium",
+      "long_low_penalty",
+      "long_no_stock",
+      "long_high_stock"
+    ],
+    "policy": [
+      "fixed",
+      "flexible"
+    ]
+  },
+  "row_grain": {
+    "episodes.csv": "case \u00d7 realization \u00d7 policy",
+    "frontier.csv": "case \u00d7 policy",
+    "incremental.csv": "comparison \u00d7 realization",
+    "pairs.csv": "case \u00d7 realization",
+    "segments.csv": "case \u00d7 policy \u00d7 segment",
+    "sensitivity.csv": "case \u00d7 fee \u00d7 shortage valuation",
+    "summary.csv": "case \u00d7 metric"
+  },
+  "schema_version": 1,
+  "study": {
+    "assets": {
+      "episodes.csv": "909a9f21b8d0d0174aeba95408c98ff97363017daca697933a5589df69757804",
+      "frontier.csv": "3d03f7648d6712046fff6e0314899694bab8220fab3f2d5ba262500f9a312217",
+      "incremental.csv": "1f36d6e6c8ad53e38c3794318b1bacd64cc0c291a3f17fa08e00637dce7395a8",
+      "pairs.csv": "e72112ad0570e2d7ee5094d91722e5f08de1c792b585b9d9d6fb1aaf8168d16d",
+      "segments.csv": "d01ad71cf8b93bb6354bc2f3e9135a4e99acd9a3afdf8931218193d85d4fcc2b",
+      "sensitivity.csv": "11aaf1e7046eac7c324079046653ff981a40c30e3262382de66ae54f4f366f43",
+      "summary.csv": "87ea25072135defe332c2e7167824666da087e852340fc9654219e761a147ef4"
+    },
+    "budget": {
+      "max_calls": 4608,
+      "reservation_per_block": 456,
+      "wall_seconds": 900.0
+    },
+    "cases": [
+      {
+        "callable_only": false,
+        "duration": 2,
+        "loss": 0.0,
+        "name": "normal_single",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "single",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 2,
+        "loss": 0.0,
+        "name": "normal_full",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 2,
+        "loss": 0.5,
+        "name": "half_outage_single",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "single",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 2,
+        "loss": 1.0,
+        "name": "full_outage_single",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "single",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_full",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_ablation",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "ablate",
+        "stock": 0.9
+      },
+      {
+        "callable_only": true,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_callable",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "coverage",
+        "stock": 0.9
+      },
+      {
+        "callable_only": true,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_reserve",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.25,
+        "reserve_price": 2.0,
+        "routes": "coverage",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_premium",
+        "penalty": 1.0,
+        "premium": 35.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_low_penalty",
+        "penalty": 0.5,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": 0.9
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_no_stock",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": null
+      },
+      {
+        "callable_only": false,
+        "duration": 4,
+        "loss": 1.0,
+        "name": "long_high_stock",
+        "penalty": 1.0,
+        "premium": 0.0,
+        "qualification": 0.0,
+        "reserve_fraction": 0.0,
+        "reserve_price": 0.0,
+        "routes": "full",
+        "stock": 0.98
+      }
+    ],
+    "completed_indices": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307
+    ],
+    "cumulative_seconds": 180.37979720000294,
+    "event_calendar": {
+      "announcement": "each affected week at decision time",
+      "closure_plant": 1,
+      "reserve_plant": 2,
+      "scenario_weight": "none; every case is conditional",
+      "start_week": 9
+    },
+    "indices": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307
+    ],
+    "inference": "exploratory development; marginal 95% paired t intervals without multiplicity adjustment",
+    "initial_settings": {
+      "alpha": 0.3,
+      "buffer_quantile": 0.0,
+      "horizon": 1,
+      "lookback": 4,
+      "method": "seasonal_naive",
+      "mip_gap": 0.005,
+      "planning_penalty_factor": 1.0,
+      "protection_quantile": 0.9,
+      "protection_weight": 0.5,
+      "season_length": 8,
+      "time_limit": 0.5
+    },
+    "namespace": "development",
+    "reserved_calls": 3648,
+    "runtime": {
+      "highs": "1.12.0",
+      "logical_cpus": 16,
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+      "python": "3.13.7",
+      "scipy": "1.18.1",
+      "thread_env": {
+        "MKL_NUM_THREADS": null,
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null
+      }
+    },
+    "schema_version": 1,
+    "scored_policy_fallbacks": 0,
+    "scored_policy_timeouts": 0,
+    "seconds_this_run": 180.38054919999558,
+    "signature": "43ee69c0ec907bdf031559b9868697fec80d4b71cb59831ee6e127f4130dfbe2",
+    "solver_calls": 3648,
+    "source": {
+      "commit": "0e837df1576b5446e39210819689e2db0423d851",
+      "dirty": false
+    },
+    "source_digest": "a2eeb4d7860080f1bf3935a1dc46d879333fab78d4878f5dda6d458aad1af18d",
+    "status": "complete",
+    "weeks": 24
+  },
+  "study_manifest_sha256": "62b50ef4be637d8b3ae0d3d7f9a14b20664391ed57529dc96dc7445609b32358",
+  "units": {
+    "capacity": "machine hours",
+    "cash": "modeled BRL per 24-week episode",
+    "service": "fraction of units",
+    "volume": "units"
+  }
+}
