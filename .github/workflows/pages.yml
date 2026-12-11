@@ -1,8 +1,12 @@
-# Install as .github/workflows/pages.yml only in the approved standalone demo repository.
 name: Deploy the reviewed planning dashboard
 
 on:
   workflow_dispatch:
+    inputs:
+      commit:
+        description: Full commit SHA that passed the public validation workflows
+        required: true
+        type: string
 
 permissions: {}
 
@@ -23,8 +27,11 @@ jobs:
       - name: Verify approved dashboard files
         working-directory: site
         shell: bash
+        env:
+          APPROVED_COMMIT: ${{ inputs.commit }}
         run: |
           set -euo pipefail
+          test "$APPROVED_COMMIT" = "$GITHUB_SHA"
           test -z "$(find . -type l -print -quit)"
           sha256sum --strict --check ../SITE-SHA256SUMS
           diff -u <(cut -c 67- ../SITE-SHA256SUMS | LC_ALL=C sort) \

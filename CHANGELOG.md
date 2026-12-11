@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 · 2026-12-11
+
+- Published the unified planning workspace with 17 destinations, one grouped navigation and light and dark themes.
+- Standardized analytical precision, corrected desktop ledger clipping and improved mobile production scheduling with touch inspection, swipe navigation and a focused time window.
+- Retained the frozen v0.3.0 scientific evidence and historical release packages. The browser verifies evidence digests before presenting results.
+- Added public frontend parity, accessibility, interaction and visual verification. The stable static package includes its release receipt, full site inventory and dependency notices.
+
 ## 0.3.0 · 2026-12-11 · private release package
 
 - Fixed landing links that extended beyond study cards and added responsive and 200% text-size browser checks.

@@ -1,0 +1,41 @@
+name: Unified frontend review
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  frontend-review:
+    runs-on: windows-2025
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13.7'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.22.2'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - run: node node_modules/playwright/cli.js install chromium
+      - run: npm run review -- --visual
+      - run: npm run release:package
+      - run: npm run release:package -- --verify
+      - name: Compare the build and release checksums with the publication tree
+        shell: pwsh
+        run: |
+          git diff --no-index --exit-code -- dist ../site
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          git diff --no-index --exit-code -- ../runs/frontend/release/SHA256SUMS "../release/v$version/SHA256SUMS"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git diff --no-index --exit-code -- ../runs/frontend/release/RELEASE.json "../release/v$version/RELEASE.json"
+          exit $LASTEXITCODE

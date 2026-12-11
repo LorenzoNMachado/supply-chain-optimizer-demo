@@ -41,7 +41,8 @@ def stage(output):
             "Strategy entry does not match the embedded presentation template")
     strategy_entry.write_bytes(embedded)
     for name in WEB:
-        (output / name).write_bytes((SOURCE / name).read_bytes().replace(b"\r\n", b"\n"))
+        source = ROOT / "release/v0.3.0/ATTRIBUTION.md" if name == "ATTRIBUTION.md" else SOURCE / name
+        (output / name).write_bytes(source.read_bytes().replace(b"\r\n", b"\n"))
     (output / ".nojekyll").touch()
     base = {"industrial": industrial_b, "predictive": retail_b, "brief": strategy.canonical({
         "schema": 1,

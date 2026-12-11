@@ -1,0 +1,34 @@
+{
+  "name": "optimizer-workspace",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "npm run evidence",
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "npm run evidence",
+    "build": "tsc --noEmit && vite build && node tools/site.mjs",
+    "evidence": "python -S tools/stage.py",
+    "test": "node --experimental-strip-types --test tools/parity.test.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "review": "node --experimental-strip-types tools/review.mjs",
+    "release:package": "python -S tools/package_release.py"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "4.7.0",
+    "axe-core": "4.11.1",
+    "pixelmatch": "7.1.0",
+    "playwright": "1.58.2",
+    "pngjs": "7.0.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}
