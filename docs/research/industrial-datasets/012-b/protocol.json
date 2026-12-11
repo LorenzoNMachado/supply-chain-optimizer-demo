@@ -1,0 +1,31 @@
+{
+  "dataset_revision": "c374e85975c82816c495acfa904cc55ab14a47d3",
+  "official_train_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+  "official_eval_sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+  "train_first": "2024-03-28",
+  "train_last": "2024-06-11",
+  "validation_first": "2024-06-12",
+  "validation_last": "2024-06-25",
+  "selection_seed": 1202,
+  "per_city_exposure_cap": 40,
+  "exposure_thresholds": [
+    0.05,
+    0.15
+  ],
+  "minimum_history": 14,
+  "seasonal_lag": 7,
+  "moving_average_window": 7,
+  "smoothing_alpha": 0.3,
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "trees": 160,
+  "leaves": 31,
+  "min_data_leaf": 80,
+  "learning_rate": 0.05,
+  "threads": 4,
+  "max_training_seconds": 600,
+  "evaluation_payload_read": false
+}

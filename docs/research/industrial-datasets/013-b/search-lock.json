@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "case": "G1-7",
+  "baseline_witness_sha256_lf": "55c44bfce7a6d3fe3a2748be6d785c8c85ec3640af918e0e5c0d81b1d41420fe",
+  "workbook_sha256": "8f06954c2c88850041888cc0eb97ee25b8116661a0b7f3fe78c68c37d6fdb009",
+  "algorithm": "Deterministic sampled finite assignment search with exact earliest feasible timing, grouped flavors and weekly continuity DP",
+  "seed": 1307,
+  "assignment_draws_per_week": 512,
+  "beam_per_opening_line": 24,
+  "retained_paths": 32,
+  "wall_seconds": 90,
+  "capacity_buffer_rules": "013-A exact verifier",
+  "objective": "native weighted total; compare lexicographically by max completion, schedule identity after objective",
+  "acceptance": "Commit only independently verified zero-terminal-backlog schedules under the frozen case. Keep verified heuristic if search fails, times out before improving, or returns a larger objective. Report no global bound or gap.",
+  "distance_from_full_model": [
+    "Produce due-week demand exactly",
+    "Keep heuristic lot counts and equal per-product/week lot quantities",
+    "Flavor blocks are contiguous",
+    "Use a fixed just-in-time dispatch rule",
+    "Sample allocations and prune weekly path states"
+  ]
+}

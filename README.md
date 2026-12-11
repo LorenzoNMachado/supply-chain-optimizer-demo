@@ -1,55 +1,53 @@
 # Supply Chain & Production Optimizer
 
-[**Open the planning workspace**](https://lorenzonmachado.github.io/supply-chain-optimizer-demo/) · [v0.2.0 release](https://github.com/LorenzoNMachado/supply-chain-optimizer-demo/releases/tag/v0.2.0) · [Executive case study](docs/release/executive-case-study.md)
+This portfolio combines industrial production scheduling and applied machine learning. It compares two feasible beverage production schedules under shared constraints and tests whether historical stockout information improves next-day retail sales forecasts. A third study uses a simulated supply chain to quantify sourcing and capacity trade-offs.
 
-Which factories should supply each distribution center, and when is an alternate route or reserve capacity worth paying for? This project uses mixed-integer optimization and paired experiments to compare sourcing, production and service decisions under disruption.
+[Live dashboard · published v0.3.0](https://lorenzonmachado.github.io/supply-chain-optimizer-demo/) · [v0.3.0 dashboard package](release/v0.3.0/optimizer-executive-v0.3.0.zip) · [Case study](docs/release/014-b/CASE-STUDY.md)
 
-## Confirmatory results
+The v0.3.0 dashboard verifies and reproduces archived evidence from static files. It performs neither live training nor live optimization. The three studies use separate evidence and do not describe an observed end-to-end supply chain.
 
-Flexible sourcing and fixed-sourcing optimization used matched information, forecasts and stock protection across 77 synthetic episode pairs per scenario.
+![Executive workspace with industrial planning, predictive intelligence, and synthetic strategy results](docs/release/014-b/screenshots/1440-workspace.png)
 
-| Scenario | Mean modeled cost reduction | 95% simultaneous interval | Fill-rate change |
-| --- | ---: | ---: | ---: |
-| Normal operation | **10.28%** / BRL 253,609 | BRL 238,644–268,573 | +0.004 pp |
-| Factory outage | **14.88%** / BRL 394,747 | BRL 377,565–411,929 | **+2.16 pp** |
+## Results and evidence
 
-The outage fill-rate interval is +2.03 to +2.29 pp. The modeled cost reduction combines about BRL 185,407 in operating costs and BRL 209,341 in shortage penalties. The factory, routing and cost parameters are simulated. [Published estimates](docs/benchmarks/round-008-b2/executive/confirmatory-primary.csv)
+| Study | Findings | Scope |
+| --- | --- | --- |
+| Industrial Production Planning | **14.10% lower weighted objective** (78 to 67) and **43.75% fewer paired changeovers** (16 to 9). Both plans meet all four modeled due dates for 2,700,948 L. | Published Brazilian beverage parameters and independently verified counterfactual schedules. The objective uses nonmonetary weights. Exact rational-time physical replay checks both schedules. The restricted search provides no global bound. |
+| Predictive Intelligence | Stock-history LightGBM recorded **32.79% WAPE**, a matched improvement of **0.32 percentage points** over sales-only LightGBM. The comparison covers 350,000 targets from 50,000 series, with six favorable days out of seven. | Normalized observed sales from the frozen FreshRetailNet-50K evaluation. Pooled stock-history intervals met the locked calibration criterion. The cohort with zero recorded stockout hours from 06:00 to 22:00 missed it. Stockouts can censor sales, and the single correlated week limits generalization. |
+| Supply Chain Strategy | Flexible sourcing lowered modeled outage cost by **14.88%** and raised fill rate by **2.16 percentage points** versus fixed sourcing over 77 paired outage episodes. In normal operation, modeled cost fell by **10.28%**. | Synthetic BRL scenarios with common forecasts, protection and information. The Online Retail II exhibit uses weekly sales aggregates in a separate simulated-network replay. |
 
-## Planning workspace
+[Evidence projections](docs/benchmarks/round-014-b/README.md) · [Desktop and mobile screenshots](docs/release/014-b/QA.md)
 
-Seven modules cover the executive overview, network allocation, weekly disruption, break-even, the cost–service frontier, historical forecasts and reproducibility. The price tools revalue frozen plans. Previously reoptimized cases appear in a separate view.
+## Technology and validation
 
-![Executive overview with cost, service and policy ledgers](docs/screenshots/1440-overview.png)
+- **Planning.** Python 3.13, SciPy/HiGHS for the synthetic planning models, and exact rational-time verification for beverage schedules.
+- **Forecasting.** LightGBM, Polars and NumPy for chronological features, stock-history comparisons and locked interval calibration.
+- **Dashboard.** Static HTML, CSS, JavaScript and SVG, with SHA-256 manifests and a deterministic ZIP. Playwright and axe-core exercise layouts and interactions.
+- **Automated checks.** The release review runs 337 Python tests, 9 JavaScript tests and 25 research checks, totaling **371**. The sanitized source snapshot includes the 365 data-free checks that are independent of the original audit archive. Browser QA adds 44 view/width checks at 1440, 1280, 768 and 360 px and 8 landing layout checks at 100% and 200% text size.
 
-[Network](docs/screenshots/1440-network.png) · [Disruption](docs/screenshots/1440-disruption.png) · [Break-even](docs/screenshots/1440-flexibility.png) · [Frontier](docs/screenshots/1440-frontier.png) · [Forecasting](docs/screenshots/1440-forecasting.png) · [Methodology](docs/screenshots/1440-methodology.png) · [Mobile](docs/screenshots/360-overview.png)
+## Reproduce the evidence
 
-## Reproduction
-
-The dashboard uses static HTML, CSS, JavaScript and SVG, with locally bundled Inter. The same files run on localhost or on a static HTTPS host. Python is needed only for the local server or to reproduce the release artifact.
+With standard-library Python, verify the package and open `http://127.0.0.1:8000/`.
 
 ```text
-python -S scripts/executive_bundle.py verify docs/benchmarks/round-008-b2/executive
-python -S scripts/build_dashboard.py runs/verified --verify-zip release/v0.2.0/optimizer-executive-v0.2.0.zip
-python -m http.server 8000 --bind 127.0.0.1 --directory runs/verified
+python -S scripts/build_case_dashboard.py build runs/dashboard --verify-zip release/v0.3.0/optimizer-executive-v0.3.0.zip
+python -m http.server 8000 --bind 127.0.0.1 --directory runs/dashboard
 ```
 
-Open http://127.0.0.1:8000. Use a fresh output path for each build. The packaged files also serve directly from `site/`.
-
-Use CPython 3.13.7 and Node.js 22 or later for the pinned benchmark and test environment. Create a virtual environment with `python -m venv .venv`. Activate it using `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in a POSIX shell.
+For tests, use a CPython 3.13.7 virtual environment and Node.js 22 or later.
 
 ```text
 python -m pip install -r requirements-benchmark.txt -r requirements-industrial.txt
 python -m pip install --no-deps --no-build-isolation -e .
 python -m pytest -q tests
 python -S scripts/build_dashboard.py runs/dashboard-ci --verify-zip release/v0.2.0/optimizer-executive-v0.2.0.zip
-node --test tests/dashboard.test.mjs
-supply-opt --scenario all --seed 42 --time-limit 20 --output runs/reference
+node --test tests/dashboard.test.mjs tests/case-dashboard.test.mjs
+python -m pip install -r docs/research/industrial-datasets/012-b/requirements.txt
+python -m unittest discover -s docs/research/industrial-datasets/012-b -p "test_*.py"
 ```
 
-The 331 Python tests include all eight deterministic plan validations. Six JavaScript tests check the evidence contract, archive calculations and integrity. Verified evidence is available as archived, paired aggregates. Historic checkpoint logs, raw Online Retail II transactions and original Trigeiro instances are outside this distribution. The full 337-test suite and dashboard rebuild use the included fixtures. [Release notes and scope](docs/RELEASE.md)
+Experimental reproduction requires separately acquired source data. Exact reconciliation of the original retail evaluation also requires its original sealed artifacts and execution context. The static build and automated suites use archived aggregates or synthetic fixtures. [Acquisition and reproduction](docs/methodology/study-reproduction.md) · [Numerical conventions](docs/methodology/numerical-domain.md)
 
-## Methodology and license
+## Software and data attribution
 
-The deterministic and prospective layers plan production and distribution with capacity, eligibility and material-balance constraints. Prospective decisions use released information. Independent checks verify physical feasibility and economic ledgers. Historical forecasting uses recorded retail sales as a proxy for demand in a simulated network, with no direct observation of unmet demand. The theoretical perfect-information runs reached their time limit. [MILP model](docs/methodology/deterministic-milp.md) · [Numerical domain](docs/methodology/numerical-domain.md)
-
-Original software is released under MIT. Online Retail II and Inter retain their own licenses and notices. [MIT license](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+Original software is MIT-licensed. Piñeros, Toscano, Ferreira and Morabito's beverage benchmark, Dingdong Limited's FreshRetailNet-50K, and Daqing Chen's Online Retail II carry separate CC BY 4.0 terms. Inter is distributed under SIL OFL 1.1. [MIT license](dashboard/cases/LICENSE) · [Dataset citations, transformations and font notice](dashboard/cases/ATTRIBUTION.md)

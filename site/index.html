@@ -3,51 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Verified sourcing, production capacity and disruption planning evidence.">
+  <meta name="description" content="Verified industrial scheduling, retail forecasting and synthetic supply chain planning studies.">
   <meta name="color-scheme" content="light">
-  <title>Supply Chain Optimizer | Planning Workspace</title>
+  <title>Supply Chain Optimizer | Evidence Workspace</title>
   <link rel="icon" href="data:,">
-  <link rel="preload" href="inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <link rel="preload" href="strategy/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="strategy/styles.css">
+  <link rel="stylesheet" href="cases.css">
+  <script type="module" src="cases.js"></script>
 </head>
-<body>
-  <a class="skip" href="#content">Skip to decision evidence</a>
-  <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation">
-    <a class="brand" href="#overview" aria-label="Supply Chain Optimizer home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6h12v12H6zM6 12h12M12 6v12"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
-      <span class="brand-copy">Supply Chain<strong>Optimizer</strong></span>
-    </a>
-    <nav aria-label="Sections">
-      <div class="nav-group"><p class="nav-heading">Strategic planning</p>
-        <a href="#overview" aria-current="page" aria-label="Executive Overview" title="Executive Overview"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16m-10 0v10"/></svg><span>Executive Overview</span></a>
-        <a href="#network" aria-label="Network &amp; Allocation" title="Network &amp; Allocation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7 10 5L7 17"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="18" r="2"/></svg><span>Network &amp; Allocation</span></a>
-        <a href="#disruption" aria-label="Disruption Analysis" title="Disruption Analysis"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Disruption Analysis</span></a>
-      </div>
-      <div class="nav-group"><p class="nav-heading">Decision economics</p>
-        <a href="#flexibility" aria-label="Flexibility &amp; Break-even" title="Flexibility &amp; Break-even"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16m-8-4 5-5 4 1 7-7"/></svg><span>Flexibility &amp; Break-even</span></a>
-        <a href="#frontier" aria-label="Cost–Service Frontier" title="Cost–Service Frontier"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v16h16"/><circle cx="8" cy="14" r="1"/><circle cx="13" cy="10" r="1"/><circle cx="18" cy="6" r="1"/></svg><span>Cost–Service Frontier</span></a>
-      </div>
-      <div class="nav-group"><p class="nav-heading">Analytics</p>
-        <a href="#forecasting" aria-label="Forecasting &amp; History" title="Forecasting &amp; History"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 4 2 5-6" /></svg><span>Forecasting &amp; History</span></a>
-        <a href="#methodology" aria-label="Methodology" title="Methodology"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5zm9 0v5h5M8 12h8m-8 4h8"/></svg><span>Methodology</span></a>
-      </div>
-    </nav>
-    <div class="side-note"><span>Model evidence workspace</span><strong>v0.2.0</strong></div>
-  </aside>
-  <div class="workspace">
-    <header class="topbar">
-      <div class="trail">
-        <button type="button" class="nav-toggle" aria-controls="sidebar" aria-expanded="true" aria-label="Collapse navigation" title="Toggle navigation">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M5.5 8h1M5.5 12h1"/></svg>
-        </button>
-        <span class="breadcrumb"><span id="location-group">Strategic planning</span><span aria-hidden="true">/</span></span>
-        <strong id="location">Executive Overview</strong>
-      </div>
-      <div class="top-context"><span id="policy-indicator"></span><span id="verification" class="status" role="status">Checking evidence</span></div>
-    </header>
-    <main id="content" tabindex="-1"><p class="loading" role="status">Loading verified evidence…</p></main>
-    <footer class="footer"><span>Supply Chain &amp; Production Optimizer</span><a href="#methodology">Evidence and reproduction</a></footer>
-  </div>
+<body class="case-shell">
+  <a class="skip" href="#content">Skip to study evidence</a>
+  <header class="evidence-header">
+    <a class="suite-brand" href="#workspace">Supply Chain <strong>Optimizer</strong></a>
+    <label class="select-case" for="case-selector"><span>Case</span>
+      <select id="case-selector">
+        <option value="workspace">Executive workspace</option>
+        <option value="industrial">Industrial Production Planning</option>
+        <option value="predictive">Predictive Intelligence</option>
+        <option value="strategy">Supply Chain Strategy</option>
+      </select>
+    </label>
+    <span id="verification" class="status" role="status">Checking evidence</span>
+  </header>
+  <main id="content" tabindex="-1"><p class="loading" role="status">Loading verified evidence…</p></main>
+  <footer class="footer"><span>Evidence release v0.3.0</span><a href="ATTRIBUTION.md">Data attribution</a></footer>
 </body>
 </html>

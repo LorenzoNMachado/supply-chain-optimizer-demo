@@ -25,9 +25,55 @@ jobs:
       - run: python -m pip install -r requirements-industrial.txt
       - run: python -m pip install --no-deps --no-build-isolation -e .
       - run: python -m pip check
-      - run: python -m pytest -q
+      - run: python -m pytest -q tests
       - run: python scripts/executive_bundle.py verify docs/benchmarks/round-008-b2/executive
       - run: python -S scripts/build_dashboard.py runs/dashboard-ci --verify-zip release/v0.2.0/optimizer-executive-v0.2.0.zip
       - run: node --test tests/dashboard.test.mjs
+      - run: python -S scripts/build_case_dashboard.py build runs/case-dashboard-ci --verify-zip release/v0.3.0/optimizer-executive-v0.3.0.zip
+      - name: Verify the proposed publication overlay
+        if: ${{ hashFiles('scripts/prepare_public_snapshot.py') != '' }}
+        run: python -S scripts/prepare_public_snapshot.py runs/public-overlay-ci --verify-zip release/v0.3.0/optimizer-public-overlay-v0.3.0.zip
+      - run: node --test tests/case-dashboard.test.mjs
       - run: supply-opt --scenario all --seed 42 --time-limit 20 --output runs/ci
       - run: supply-opt-prospective episode --weeks 2 --max-calls 5 --wall-seconds 45 --output runs/prospective-ci
+  research:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    env:
+      POLARS_MAX_THREADS: "4"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13.7'
+          cache: pip
+          cache-dependency-path: docs/research/industrial-datasets/012-b/requirements.txt
+      - run: python -m pip install -r docs/research/industrial-datasets/012-b/requirements.txt
+      - run: python -m pip check
+      - name: Research checks with synthetic witnesses and sealed-origin fixtures
+        run: python -m unittest discover -s docs/research/industrial-datasets/012-b -p "test_*.py" -v
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13.7'
+      - run: npm install --prefix runs/dashboard-qa --no-save playwright@1.58.2 axe-core@4.11.1
+      - run: node runs/dashboard-qa/node_modules/playwright/cli.js install --with-deps chromium
+      - name: Check case integration and the seven inherited Strategy modules
+        run: |
+          python -S scripts/build_case_dashboard.py build runs/browser-site --verify-zip release/v0.3.0/optimizer-executive-v0.3.0.zip
+          python -m http.server 8000 --bind 127.0.0.1 --directory runs/browser-site &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --fail --silent --retry 5 --retry-connrefused http://127.0.0.1:8000/manifest.json > /dev/null
+          node tests/browser-cases.mjs http://127.0.0.1:8000/ runs/dashboard-qa - runs/case-browser
+          node tests/browser-dashboard.mjs http://127.0.0.1:8000/strategy/ runs/dashboard-qa - runs/strategy-browser

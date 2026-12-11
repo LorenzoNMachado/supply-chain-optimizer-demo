@@ -9,7 +9,7 @@ const [url,runner,browserPath,output] = process.argv.slice(2);
 const require = createRequire(resolve(runner,"package.json"));
 const {chromium} = require("playwright");
 const axe = require.resolve("axe-core");
-const browser = await chromium.launch({executablePath:browserPath,headless:true,args:["--no-first-run"]});
+const browser = await chromium.launch({executablePath:browserPath==="-"?undefined:browserPath,headless:true,args:["--no-first-run"]});
 const evidence = {browser:browser.version(),screens:[],states:[],unexpectedRequests:[],consoleErrors:[]};
 const views = ["overview","network","disruption","flexibility","frontier","forecasting","methodology"];
 await mkdir(output,{recursive:true});
@@ -90,7 +90,7 @@ try {
       await contains(page.locator("main"),"No shipments on the selected lanes");
       await choose(page,"study-policy","flexible");await page.locator("#network-plot").waitFor();
       await choose(page,"network-route","1-3");await contains(page.locator("#network-selection"),"Alternative");
-      await page.locator('#network-plot [data-inspect="dc:4"] rect').click();
+      await page.locator('#network-plot [data-inspect="dc:4"]').click();
       await page.waitForFunction(()=>document.querySelector("#network-dc").value==="4");
       await contains(page.locator("#network-selection"),"DC 4 fill rate");
       await open(page,"disruption");await choose(page,"study-case","long_reserve");
