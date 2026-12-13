@@ -1,0 +1,73 @@
+{
+  "archives": [
+    {
+      "bytes": 1550053,
+      "file": "optimizer-workspace-static-v0.5.0.zip",
+      "inventory": {
+        "ATTRIBUTION.md": "57703eb11130d44a3773679c9797a491df28f986b23b6a72d966628a73847320",
+        "LICENSE": "2afcca398778104fbca5e087b9a67e9e3645430130f1583ba8605c4f437dbd4f",
+        "RELEASE.json": "156a965a95fd42a1ee53c048f6525e136f9f9b64e8f93fdd1c29cf04023b69bf",
+        "SITE-SHA256SUMS": "2991a0c85fcefe4ed03a7544090a5e10707d3ab4da5d4f9788478ac9d6a75fb3",
+        "THIRD-PARTY-LICENSES.txt": "eba11dfc6b794bb6a65fd3010b58e913b20eabf956bae7215417bb736e687c18",
+        "assets/analysis-CdAR-NFz.js": "25f07bf5b528e1910f68c6d75594ed8fce287d574894ddad8ad099e60fe4ee5a",
+        "assets/charts-CRt0588I.js": "66e9777e6960fca84cf2da092c6becb342dcc7ada4f82091f78da33fc0bf05be",
+        "assets/common-BcFro6yT.js": "28c932e4c59b9349cae3631141e039d8ff99d2aa67a86c4e1fb9662363758615",
+        "assets/decision-Cmm03wAJ.js": "6e365f78105211d21498abca38115aa4c48fcb4a73d1c7629adf5591f8a2643b",
+        "assets/disruption-Cso1tK6g.js": "5abb12476f3291529d0581db35a169fd1f8ff251c04a93ef1b151291bb1f9c6d",
+        "assets/documentation-C4wLJ6hM.js": "82e802eb0ee99286fad179a96305739c081c8e2db2a12a69bfb6d3f6da2a3442",
+        "assets/flexibility-DOVet2CX.js": "29665427bf40538d58c38e19e63002a9963773599152f031dcee1e4babda201d",
+        "assets/forecast-chart-BbRmyHgb.js": "2ea11408a939350386249d620a07c6eac12ca0c76e197347c153f3fa8c3f85ee",
+        "assets/frontier-C-q6vPOi.js": "d3012365673db958b6b3469e54862105b891ea1660ca0f9bb556f0eccbd61f2e",
+        "assets/gantt-BiYbIXk3.js": "84c4faa03bc3b915a9f6cd24cb3a4d900a1a40abf700ecb69b1fedd8682ac496",
+        "assets/historical-CHbjjbYQ.js": "da32f065a7129aad9e17a1a65e5a4ef45b7f69b3b0e0e268e76145e2889c9c7b",
+        "assets/index--RmTbhbV.js": "f0c9f4d42cff16057e47822fb6f32e0bb57c570145fd0566dd29051963ef4a26",
+        "assets/index-DSP1ubQj.css": "99ad5894eb83165c6237b32563039d5f79b695797c1e5870b013536bc8c3fddc",
+        "assets/industrial-BwAw7wzW.js": "f4e2dd462a69b8a383f70723a5e6a2f7319aab12a844f7072b55cfc3e73852ce",
+        "assets/inter-latin-Dx4kXJAl.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+        "assets/network-DLkd-aQR.js": "7a9fa1907aae09bfb6590c577bf9244d9290f00008a6939310d103c6473ed4ac",
+        "assets/overview-I2V9a1aM.js": "1c70e9e33cb537ee00b6757610a00af52bee53b6061de0a831d54cee0a29188d",
+        "assets/predictive-BrfYqJQi.js": "945ad8ed588876715d44941177710253c67084d62130c1c442fb09a19c5b2545",
+        "assets/research-details-DjLW6NE-.js": "55693e4c47ae5503e510fc8260c85b92e0669630129d648b4a53b2e141d0d2dd",
+        "assets/risk-CTWmeX4y.js": "41dd4599f19d963696a1418dddefc8f9ec73d3994c3dec6dcc463cac3a7df2dc",
+        "assets/ui-C-26ETjG.js": "c9e67b1542585e0e5fc1419102079c5816371376158a5536e7674d61b208a562",
+        "brief.json": "b3eb9471850ff4600102bf77c3c9aec34054e799b7b8396db3e66e6cd19fce1e",
+        "index.html": "b1720d622a99e1156277b6e9f771f68c72a2493419fa90cff8039b381529e357",
+        "industrial.json": "2c124e790574e98e1350b726adf896243e623efa15f708c4b7142363ed0193d9",
+        "manifest.json": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+        "predictive.json": "4dd2e5a7a05850d99c8cc0514a8baa36ee217f3e1889ba25c9e4174c52fc6e62",
+        "research.json": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a",
+        "strategy/development.json": "641a1f68998101e6e176328aab2063b6e40e2d337814e0df4c1d5cf0ad9450c1",
+        "strategy/evidence.json": "23836510267c37e94dcc280c9d32f75413a6ee60625c433ec7807759d00a1f18",
+        "strategy/historical.json": "5ded9e0fe9efe8bc6c5441444e2d3dbd33cf431f0a4ec6e5f6291874cbecb3f6",
+        "strategy/inter-OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+        "strategy/network.json": "2d45884fdc1bb7c64d02ce580d2d1b61f73e92eeba3dc3501ba02bbf8fe37744",
+        "strategy/overview.json": "a44d802a2ebe4ec526203675ce31d085344d0d73273a4a363ac3cd0e7e7b6096"
+      },
+      "members": 38,
+      "sha256": "8fe76cb5722399418cdaa95bf3bb839232ef3a6de528e9235c61ca588f9a9a78"
+    }
+  ],
+  "compression": "ZIP_STORED",
+  "legacy_manifest_sha256": "14d18afb2f053a312c7831e7779c8529c2354acfdf4519aa1560f48b49828360",
+  "licenses": {
+    "Inter": "OFL-1.1",
+    "included_data_projections": "CC-BY-4.0 where derived from the attributed datasets",
+    "lucide-react": "ISC",
+    "project": "MIT",
+    "react": "MIT",
+    "react-dom": "MIT",
+    "scheduler": "MIT"
+  },
+  "public_evidence_manifest_sha256": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+  "publication_authorized": false,
+  "release": {
+    "kind": "research-grade decision-support prototype",
+    "node": "22.22.2",
+    "publicSubpath": "/supply-chain-optimizer-demo/",
+    "python": "3.13.7",
+    "status": "stable",
+    "version": "v0.5.0"
+  },
+  "research_projection_sha256": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a",
+  "status": "stable"
+}

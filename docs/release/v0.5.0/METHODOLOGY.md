@@ -1,0 +1,18 @@
+# Scientific interpretation
+
+Approved wording and qualification for all 14 eligible claims appear in the workspace evidence center and the aggregate `research.json` projection. Numerical results retain their source precision. Display tables round only at rendering time.
+
+| Claims | Evidence and boundary |
+| --- | --- |
+| DET-01, PRO-02 | Deterministic synthetic planning uses fully informed scenarios with legacy economic settlement by default. The prospective outage contrast is paired on demand and resources. Repricing holds dispatch fixed. Archived reoptimization points are separately solved. |
+| G1-03, G1-04 | The historical 78/67 comparison used different decision-selection criteria. The matched 69/67/66 experiment shares the native objective and physical family. The 37 bound has that family only. Exact replay checks eligibility, preparation/filling synchronization, cleaning, hygiene, calendars and tank constraints. |
+| ML-05 to ML-07, ML-12 | Official WAPE uses normalized observed sales on seven consumed dates. The feature ablation and interval comparisons are exploratory across development windows. Tuning missed materiality, and ID-free and CQR results do not change the official model. The Round 020-B calendar/category profile is a separate forecast-only diagnostic with different information, training population and horizon. |
+| CEN-08, CEN-09 | Artificial masking recovers previously observed sales in the benchmark. Inventory thresholds and latent demand are known only in the synthetic experiment. Misspecified reconstruction failed with −44.21% bias. Its replay can still yield a lower modeled cost. |
+| SET-10 | The optional mandatory policy imposes fulfilled = min(demand, opening + admissible arrivals). Demand expires each period. In the two-week fixture, economic settlement permits deferral, mandatory settlement rejects it, and the minimum objective agrees under the stated costs. General objective equivalence needs time-constant shortage prices, nonnegative holding, closing-only storage and compatible stock constraints. |
+| PP-11 | P3 versus P1 is the registered mean-cost contrast at matched forecasts in a synthetic two-route network. The adjusted 97.5% interval is −18.76% to −10.21%. The modeled shortage penalty falls while operating cost, inventory and expiry rise. P0/P2 comparisons are descriptive. The separate sales-proxy replay makes no claim about the retailer's operations. |
+| JOINT-13 | Alternative joint generators failed the registered gates. The fallback's locked lead-time coverage is 55.27%–62.89% against nominal 80%. The cumulative intervals are computed from weighted paths. Computational feasibility and forecast calibration are independent. |
+| RISK-14 | On 256 synthetic pairs the original generator is fixed across policies. At α = 0.75 there are 64 tail episodes per policy. P4 meets the +2% mean-cost gate and misses the required 5% material tail reduction. Empirical CVaR derives from realized costs. Historical planned tail diagnostics require full registered reexecution. |
+
+**Verification levels.** Aggregate integrity verifies files and approved projection digests. Score reconstruction needs the recorded scored inputs or matched statistic operands. Physical witness replay independently checks admissibility and conserved quantities. Full reexecution uses the registered data, seeds and procedure to regenerate outputs. These evidence levels have distinct requirements.
+
+**Time and information.** Operational decisions use forecasts issued before demand, respect known disruptions and lead times, settle available inventory FIFO, and reconcile expiry and terminal commitments. The static app has no solver and issues no operational decisions.

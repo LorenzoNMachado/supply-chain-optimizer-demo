@@ -13,6 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          ref: 9e79b5d1ac9f61f325ce24e2d823531c6bc6c344
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
@@ -39,3 +40,19 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           git diff --no-index --exit-code -- ../runs/frontend/release/RELEASE.json "../release/v$version/RELEASE.json"
           exit $LASTEXITCODE
+
+  stable-site:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify the complete static publication inventory
+        working-directory: site
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -z "$(find . -type l -print -quit)"
+          sha256sum --strict --check ../SITE-SHA256SUMS
+          diff -u <(cut -c 67- ../SITE-SHA256SUMS | LC_ALL=C sort) <(find . -type f -printf '%P\n' | LC_ALL=C sort)
+          python -c 'import json; r = json.load(open("RELEASE.json")); assert r["application_version"] == "v0.5.0" and r["status"] == "stable"'
