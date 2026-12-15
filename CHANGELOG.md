@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.1
+
+- Refine the planning workstation interface. Decorative status indicators, mechanical link arrows and repeated separators are removed, and the navigation groups are renamed Demand Forecasting, Decision Analysis and Market Analysis.
+- Join provider and series with a colon in the native CSV attribution field. Give chart legends distinct patterns in forced colors, and wrap table cells only between words.
+- Keep the 22 routes, eight qualified market series, two cost scenarios, frozen evidence and the February and December 2027 PTAX block.
+
 ## v0.6.0
 
 - Publish the planning workstation with 22 routes, eight qualified market series and two fixed-quantity cost scenarios.

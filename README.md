@@ -2,7 +2,7 @@
 
 An interactive decision-support demonstration for industrial planning. It brings together supply chain analytics, operations research, production scheduling, market and commodity intelligence, and predictive and prescriptive analysis in one browser workspace.
 
-[Open the interactive demo](https://lorenzonmachado.github.io/supply-chain-optimizer-demo/) · [v0.6.0 release](https://github.com/LorenzoNMachado/supply-chain-optimizer-demo/releases/tag/v0.6.0) · [Download the sanitized source](https://github.com/LorenzoNMachado/supply-chain-optimizer-demo/releases/download/v0.6.0/optimizer-workspace-source-v0.6.0.zip)
+[Open the interactive demo](https://lorenzonmachado.github.io/supply-chain-optimizer-demo/) · [v0.6.1 release](https://github.com/LorenzoNMachado/supply-chain-optimizer-demo/releases/tag/v0.6.1) · [Download the sanitized source](https://github.com/LorenzoNMachado/supply-chain-optimizer-demo/releases/download/v0.6.1/optimizer-workspace-source-v0.6.1.zip)
 
 ## Business problem
 
@@ -13,10 +13,10 @@ Planners balance capacity, service and cost under uncertain demand and supply. A
 | Workspace | Decisions and evidence |
 | --- | --- |
 | Industrial planning | Compare paired-stage production schedules, lot intervals, utilization, inventory and fulfillment on archived beverage benchmarks. |
-| Predictive intelligence | Examine historical observed sales, stock-aware forecast comparisons, evaluation windows and uncertainty calibration. |
+| Demand forecasting | Examine historical observed sales, stock-aware forecast comparisons, evaluation windows and uncertainty calibration. |
 | Supply chain strategy | Inspect modeled plant-to-distribution-center flows, disruptions, flexibility break-even points and cost–service frontiers. |
-| Decision intelligence | Compare deterministic and stochastic planning policies on paired paths. Review scenario quality and independently measured tail risk. |
-| Market intelligence | Inspect licensed and attributed commodity, energy and FX series. Revalue two synthetic industrial cases using explicit quantities, benchmark prices and matched monthly reference exchange rates. |
+| Decision analysis | Compare deterministic and stochastic planning policies on paired paths. Review scenario quality and independently measured tail risk. |
+| Market analysis | Inspect licensed and attributed commodity, energy and FX series. Revalue two synthetic industrial cases using explicit quantities, benchmark prices and matched monthly reference exchange rates. |
 
 ## Selected findings
 
@@ -30,15 +30,15 @@ These results describe the archived scenarios, metrics and information sets. App
 
 ### Production schedule
 
-![Production schedule with paired resource tracks, the weekly calendar and an exact-lot inspector](docs/release/v0.6.0/screenshots/production-schedule.webp)
+![Production schedule with paired resource tracks, the weekly calendar and an exact-lot inspector](docs/release/v0.6.1/screenshots/production-schedule.webp)
 
 ### Market intelligence
 
-![Market Monitor with native prices, period changes and the instrument source inspector](docs/release/v0.6.0/screenshots/market-monitor.webp)
+![Market Monitor with native prices, period changes and the instrument source inspector](docs/release/v0.6.1/screenshots/market-monitor.webp)
 
 ### Industrial cost exposure
 
-![Cost Exposure with synthetic process heat assumptions, modeled totals and contribution detail](docs/release/v0.6.0/screenshots/cost-exposure.webp)
+![Cost Exposure with synthetic process heat assumptions, modeled totals and contribution detail](docs/release/v0.6.1/screenshots/cost-exposure.webp)
 
 ## Optimization and system architecture
 
@@ -48,10 +48,10 @@ The static TypeScript frontend loads hashed evidence and market snapshots. Real 
 
 ## Installation and reproducibility
 
-The static bundle can be served over localhost or HTTPS. The source bundle includes the locked frontend, approved evidence projections and normalized market snapshots. Use the documented Python and Node versions to verify the inventory, rebuild the workspace and reproduce the ZIPs. [Installation and reproduction](docs/release/v0.6.0/REPRODUCTION.md)
+The static bundle can be served over localhost or HTTPS. The source bundle includes the locked frontend, approved evidence projections and normalized market snapshots. Use the documented Python and Node versions to verify the inventory, rebuild the workspace and reproduce the ZIPs. [Installation and reproduction](docs/release/v0.6.1/REPRODUCTION.md)
 
 ## Data, licensing and limitations
 
 The project code is MIT-licensed. Market and research data retain their own terms. USD/BRL PTAX is separately attributed under ODbL 1.0. Federal EIA and USDA observations carry agency attribution. Selected benchmark histories remain metadata-only where downstream rights have not been verified. Licensed reference prices describe their documented market basis and may differ from acquisition costs. Period data can be revised and do not constitute complete point-in-time histories.
 
-PTAX conversions require a complete calendar-eligible month. This release applies the standing 2027 rules and withholds February and December conversions while special bulletin terms remain unverified. The outstanding manual screen-reader check concerns narration of the selected Price History ledger row. Market snapshots are refreshed manually. [Data sources and attribution](docs/release/v0.6.0/DATA-SOURCES.md) · [Market valuation methods](docs/release/v0.6.0/METHODOLOGY.md) · [PTAX calendar](docs/release/v0.6.0/PTAX-CALENDAR.md)
+PTAX conversions require a complete calendar-eligible month. This release applies the standing 2027 rules and withholds February and December conversions while special bulletin terms remain unverified. The outstanding manual screen-reader check concerns narration of the selected Price History ledger row. Market snapshots are refreshed manually. [Data sources and attribution](docs/release/v0.6.1/DATA-SOURCES.md) · [Market valuation methods](docs/release/v0.6.1/METHODOLOGY.md) · [PTAX calendar](docs/release/v0.6.1/PTAX-CALENDAR.md)
