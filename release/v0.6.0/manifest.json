@@ -1,0 +1,897 @@
+{
+  "application": {
+    "publication_authorized": true,
+    "status": "stable",
+    "version": "v0.6.0"
+  },
+  "frontend_dependencies": {
+    "@babel/code-frame": {
+      "dev": true,
+      "integrity": "sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/compat-data": {
+      "dev": true,
+      "integrity": "sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/core": {
+      "dev": true,
+      "integrity": "sha512-NX8UhmsppfWGTOgqJBs5XF4NopcF8/7kKvFm+1DieVDt+58Jg/rzHkERYvnipkQ/CaYuDlMOY0XpHLQuiAIRPw==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/generator": {
+      "dev": true,
+      "integrity": "sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/helper-compilation-targets": {
+      "dev": true,
+      "integrity": "sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-globals": {
+      "dev": true,
+      "integrity": "sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-module-imports": {
+      "dev": true,
+      "integrity": "sha512-bLxkfvUEHeWShbadKTm7EfDCkosXZh6PjWEa9bYiCuob24c0nm388ara2Hz6KisGaXe+XCsi6VyfJNSJjeUUwg==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-module-transforms": {
+      "dev": true,
+      "integrity": "sha512-eY/pAYlV7pC5biPmW0M7fDqv1D+opqI0Ioa6OQeg0AV3465b8K8g9I9fvZIV11u35f7jU6q5RXYlUD6k4QLC3w==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-plugin-utils": {
+      "dev": true,
+      "integrity": "sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxPhPyehcarNv5Pyq5hutWmTVXd0XIPaI749vUIJ+vxG6KYWoVExn+lg==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-string-parser": {
+      "dev": true,
+      "integrity": "sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-validator-identifier": {
+      "dev": true,
+      "integrity": "sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-validator-option": {
+      "dev": true,
+      "integrity": "sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helpers": {
+      "dev": true,
+      "integrity": "sha512-osRuTm8SyA/jYg/+FlamAvYnCxFI89Br9nFOzDCCQrhS7pa/Z017V4E539cQux5AWtbFm4Od2SAqBAbbX2dA4w==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/parser": {
+      "dev": true,
+      "integrity": "sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/plugin-transform-react-jsx-self": {
+      "dev": true,
+      "integrity": "sha512-TL0hMc9xzy86VD31nUiwzd5otRAcyEPcsegCxolO0PvcXuH1v0kECe/UIznYFihpkvU5wg/jk4v0TTEFfm53fw==",
+      "license": "MIT",
+      "version": "7.29.7"
+    },
+    "@babel/plugin-transform-react-jsx-source": {
+      "dev": true,
+      "integrity": "sha512-06IyK09H3wi4cGbhDBwp5gUGo0IKtnYa8tyTiephirPCK6fbobVGiXMMI5zLQ4aKEYP3wZ3ArU44o+8KMrSG/Q==",
+      "license": "MIT",
+      "version": "7.29.7"
+    },
+    "@babel/template": {
+      "dev": true,
+      "integrity": "sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/traverse": {
+      "dev": true,
+      "integrity": "sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==",
+      "license": "MIT",
+      "version": "7.29.18"
+    },
+    "@babel/types": {
+      "dev": true,
+      "integrity": "sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==",
+      "license": "MIT",
+      "version": "7.29.18"
+    },
+    "@esbuild/aix-ppc64": {
+      "dev": true,
+      "integrity": "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-arm": {
+      "dev": true,
+      "integrity": "sha512-VJ+sKvNA/GE7Ccacc9Cha7bpS8nyzVv0jdVgwNDaR4gDMC/2TTRc33Ip8qrNYUcpkOHUT5OZ0bUcNNVZQ9RLlg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-arm64": {
+      "dev": true,
+      "integrity": "sha512-6AAmLG7zwD1Z159jCKPvAxZd4y/VTO0VkprYy+3N2FtJ8+BQWFXU+OxARIwA46c5tdD9SsKGZ/1ocqBS/gAKHg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-x64": {
+      "dev": true,
+      "integrity": "sha512-5jbb+2hhDHx5phYR2By8GTWEzn6I9UqR11Kwf22iKbNpYrsmRB18aX/9ivc5cabcUiAT/wM+YIZ6SG9QO6a8kg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/darwin-arm64": {
+      "dev": true,
+      "integrity": "sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/darwin-x64": {
+      "dev": true,
+      "integrity": "sha512-HQ9ka4Kx21qHXwtlTUVbKJOAnmG1ipXhdWTmNXiPzPfWKpXqASVcWdnf2bnL73wgjNrFXAa3yYvBSd9pzfEIpA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/freebsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-gA0Bx759+7Jve03K1S0vkOu5Lg/85dou3EseOGUes8flVOGxbhDDh/iZaoek11Y8mtyKPGF3vP8XhnkDEAmzeg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/freebsd-x64": {
+      "dev": true,
+      "integrity": "sha512-TGbO26Yw2xsHzxtbVFGEXBFH0FRAP7gtcPE7P5yP7wGy7cXK2oO7RyOhL5NLiqTlBh47XhmIUXuGciXEqYFfBQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-arm": {
+      "dev": true,
+      "integrity": "sha512-lPDGyC1JPDou8kGcywY0YILzWlhhnRjdof3UlcoqYmS9El818LLfJJc3PXXgZHrHCAKs/Z2SeZtDJr5MrkxtOw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-arm64": {
+      "dev": true,
+      "integrity": "sha512-8bwX7a8FghIgrupcxb4aUmYDLp8pX06rGh5HqDT7bB+8Rdells6mHvrFHHW2JAOPZUbnjUpKTLg6ECyzvas2AQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-ia32": {
+      "dev": true,
+      "integrity": "sha512-0y9KrdVnbMM2/vG8KfU0byhUN+EFCny9+8g202gYqSSVMonbsCfLjUO+rCci7pM0WBEtz+oK/PIwHkzxkyharA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-loong64": {
+      "dev": true,
+      "integrity": "sha512-h///Lr5a9rib/v1GGqXVGzjL4TMvVTv+s1DPoxQdz7l/AYv6LDSxdIwzxkrPW438oUXiDtwM10o9PmwS/6Z0Ng==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-mips64el": {
+      "dev": true,
+      "integrity": "sha512-iyRrM1Pzy9GFMDLsXn1iHUm18nhKnNMWscjmp4+hpafcZjrr2WbT//d20xaGljXDBYHqRcl8HnxbX6uaA/eGVw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-ppc64": {
+      "dev": true,
+      "integrity": "sha512-9meM/lRXxMi5PSUqEXRCtVjEZBGwB7P/D4yT8UG/mwIdze2aV4Vo6U5gD3+RsoHXKkHCfSxZKzmDssVlRj1QQA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-riscv64": {
+      "dev": true,
+      "integrity": "sha512-Zr7KR4hgKUpWAwb1f3o5ygT04MzqVrGEGXGLnj15YQDJErYu/BGg+wmFlIDOdJp0PmB0lLvxFIOXZgFRrdjR0w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-s390x": {
+      "dev": true,
+      "integrity": "sha512-MsKncOcgTNvdtiISc/jZs/Zf8d0cl/t3gYWX8J9ubBnVOwlk65UIEEvgBORTiljloIWnBzLs4qhzPkJcitIzIg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-x64": {
+      "dev": true,
+      "integrity": "sha512-uqZMTLr/zR/ed4jIGnwSLkaHmPjOjJvnm6TVVitAa08SLS9Z0VM8wIRx7gWbJB5/J54YuIMInDquWyYvQLZkgw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/netbsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-xXwcTq4GhRM7J9A8Gv5boanHhRa/Q9KLVmcyXHCTaM4wKfIpWkdXiMog/KsnxzJ0A1+nD+zoecuzqPmCRyBGjg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/netbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-Ld5pTlzPy3YwGec4OuHh1aCVCRvOXdH8DgRjfDy/oumVovmuSzWfnSJg+VtakB9Cm0gxNO9BzWkj6mtO1FMXkQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openbsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-fF96T6KsBo/pkQI950FARU9apGNTSlZGsv1jZBAlcLL1MLjLNIWPBkj5NlSz8aAzYKg+eNqknrUJ24QBybeR5A==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-MZyXUkZHjQxUvzK7rN8DJ3SRmrVrke8ZyRusHlP+kuwqTcfWLyqMOE3sScPPyeIXN/mDJIfGXvcMqCgYKekoQw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openharmony-arm64": {
+      "dev": true,
+      "integrity": "sha512-rm0YWsqUSRrjncSXGA7Zv78Nbnw4XL6/dzr20cyrQf7ZmRcsovpcRBdhD43Nuk3y7XIoW2OxMVvwuRvk9XdASg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/sunos-x64": {
+      "dev": true,
+      "integrity": "sha512-3wGSCDyuTHQUzt0nV7bocDy72r2lI33QL3gkDNGkod22EsYl04sMf0qLb8luNKTOmgF/eDEDP5BFNwoBKH441w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-arm64": {
+      "dev": true,
+      "integrity": "sha512-rMmLrur64A7+DKlnSuwqUdRKyd3UE7oPJZmnljqEptesKM8wx9J8gx5u0+9Pq0fQQW8vqeKebwNXdfOyP+8Bsg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-ia32": {
+      "dev": true,
+      "integrity": "sha512-HkqnmmBoCbCwxUKKNPBixiWDGCpQGVsrQfJoVGYLPT41XWF8lHuE5N6WhVia2n4o5QK5M4tYr21827fNhi4byQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-x64": {
+      "dev": true,
+      "integrity": "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@jridgewell/gen-mapping": {
+      "dev": true,
+      "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
+      "license": "MIT",
+      "version": "0.3.13"
+    },
+    "@jridgewell/remapping": {
+      "dev": true,
+      "integrity": "sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==",
+      "license": "MIT",
+      "version": "2.3.5"
+    },
+    "@jridgewell/resolve-uri": {
+      "dev": true,
+      "integrity": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==",
+      "license": "MIT",
+      "version": "3.1.3"
+    },
+    "@jridgewell/sourcemap-codec": {
+      "dev": true,
+      "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==",
+      "license": "MIT",
+      "version": "1.6.0"
+    },
+    "@jridgewell/trace-mapping": {
+      "dev": true,
+      "integrity": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==",
+      "license": "MIT",
+      "version": "0.3.31"
+    },
+    "@rolldown/pluginutils": {
+      "dev": true,
+      "integrity": "sha512-+d0F4MKMCbeVUJwG96uQ4SgAznZNSq93I3V+9NHA4OpvqG8mRCpGdKmK8l/dl02h2CCDHwW2FqilnTyDcAnqjA==",
+      "license": "MIT",
+      "version": "1.0.0-beta.27"
+    },
+    "@rollup/rollup-android-arm-eabi": {
+      "dev": true,
+      "integrity": "sha512-t2ZuK7AkeKqvSJFy2O48RnHVSCap7dx8B6F4WX31qNixIzjA5W/6y8biD/TYzQIUS1RGXULS9aN/QTladNYvBg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-android-arm64": {
+      "dev": true,
+      "integrity": "sha512-jP0PcyRFimL5Nk7IUIfskwJUUTA27laEKbt354EEfr9kekXYK+0UbNdwlBDiyGjiU/ZGZ15ojlfnWxGwdko6DQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-android-x64": {
+      "dev": true,
+      "integrity": "sha512-oRZrsnMrE5a0kiXKpuPkHdRfyh+w/3hskWqBqkNeMHzfl8nclIro65G8qPaeOC/wAY6m7XyY05KqKB5jqVEM9g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-darwin-arm64": {
+      "dev": true,
+      "integrity": "sha512-SSb71kxLAJB3Vn7Va5DMkviXTWlUbpHIyzC3LsEbogNpmfPTXQ1REyUWvBVDi39R5Qic0OuVvGnJolvFDkTEgw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-darwin-x64": {
+      "dev": true,
+      "integrity": "sha512-rMqxfwXSb40YaUaK4hdLjHqueQ2l318ZZiqkpLF34jsLVEsFtEvqxaQd9FLIEQOn5tXbJq4stCHlIzwIectQGA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-freebsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-k0cnYvbz44PjXrw14S1+4Q6qaEkYVo3XA6udL/OEh20g4lYA36E7KHeuOz4BNocfXgoj6Bj4tfTQ2xjBcN9d3w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-freebsd-x64": {
+      "dev": true,
+      "integrity": "sha512-F+yoIX6eYyAaNVq36UxCsl8U836xPPUKhtWzkMRVn6NJ3S0ayjoLk6/ulHt+tcLHnTTjjq6N41Cct/Xjt4OR3w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm-gnueabihf": {
+      "dev": true,
+      "integrity": "sha512-bNdH6+RTsUWe/VvRyllqLPaCR4yTe9IDRGRCghmOG+DU6AB8GoDmKzXk1ubX7mflMg+RrJac4lEfo2jtESvO6Q==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm-musleabihf": {
+      "dev": true,
+      "integrity": "sha512-8/i0QBmJPpo7ra6G+qrT1wonA6VOwlSLrco6omUAkO/t7h26KBt+QY8EJ+rkjl3abZXv+VepFFlDpIMPQpOz4w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm64-gnu": {
+      "dev": true,
+      "integrity": "sha512-7N0oODcfehRXWASTezdL9XyuhWW5i1r8oLXF35NjzZQ6ZN5ibLl6LhXXdWBp7c+HjHk/NX8I2KBNYeNC6CbN1g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm64-musl": {
+      "dev": true,
+      "integrity": "sha512-Et8LnMUk04f8yTmr/KRFb0oLdvXGWdgvX9Q5irj9DjSfTYskxNKL4pGGFyjixvEwliGfa9xV+MwLTnBLZWIYLA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-loong64-gnu": {
+      "dev": true,
+      "integrity": "sha512-lX8bDV1bXTnlcPfH8pNFsUQA1Tvv2I3tT4955LIfbeGOULC94YghMRX0QOggCLsMih/CrJ9iGX48GTHCdbGJTA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-loong64-musl": {
+      "dev": true,
+      "integrity": "sha512-c6LMfmO1YWzVUH7UYVuvDlwHwTa6viSp8oANofp/Dj/0/5r4qwGpoBMeIA8+aM3tKkigCHSj8VXud8LiLwfEdA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-ppc64-gnu": {
+      "dev": true,
+      "integrity": "sha512-hJplgP3RF5eHYL7KiXfbWifJLkKps6Pu520lW8BzAtXlbzjf0IieSwOeF6ox9vrvJNfmwLoWcoc3rOTgKvT+qA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-ppc64-musl": {
+      "dev": true,
+      "integrity": "sha512-DRilJxV94TEQrSQffjjlW/KlgTjkQULqAp2cxhqgXgfm7Mhzy6KpKIsDMLBkKscbvFo/PQH5TUsSZqlPna478g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-riscv64-gnu": {
+      "dev": true,
+      "integrity": "sha512-x/Ue14TIOJmUvggQ+feDEqqgl/8ZW6gxyu7O4SU8hepVTQxdOzDh2ZQ5UVPtnKW7V1I9ht2Wkj8byq9r6rOmZw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-riscv64-musl": {
+      "dev": true,
+      "integrity": "sha512-3Taz86JM+x34Zf+BJuPHRwMYLJCjaGDlF3gJ9LbX0xnkccKnEyKXbdqkBED77ycb+PRzJ+S69dupqXafjA6ofg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-s390x-gnu": {
+      "dev": true,
+      "integrity": "sha512-da6V4yX6vkGnOc+WoXzUeM4iRegANMay6avayeqbJpollnFjtZP7B5yJ5t1uf8XOW92dy123qY2p+HSqIN9qYA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-x64-gnu": {
+      "dev": true,
+      "integrity": "sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-x64-musl": {
+      "dev": true,
+      "integrity": "sha512-uhtiRvJqcPLps5d/TvZYrABzf4ZRmJf3iTxy5cvTK1PtoQpGQ6EWiYobTEDm1eeCV9JkUbw/aP4hnH1fgbQDMA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-openbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-Bza72d37IuR+udHsNpFsWkKbN5p1/31F7+TGNs5hTaEs1WUMz/eqiOqE1biRbN3UI6aFwTlEhzimm1zBPbV/1Q==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-openharmony-arm64": {
+      "dev": true,
+      "integrity": "sha512-GvguwhdgW8jvTalttw70lDBA9Jtv3QFtx0jwuXVBVE9OlWYsF11ZruXzt0+3sGvYvoO6+cpHUyf3NuZrQOMw2w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-arm64-msvc": {
+      "dev": true,
+      "integrity": "sha512-TtDhsLymrOifQgi/U36WI2R0wJp9/HghVfOu8C/OV8VB3Ovx3vhZ3DkZjk+oSzI7e43tO17TMyAFfHiQaBpWHg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-ia32-msvc": {
+      "dev": true,
+      "integrity": "sha512-ZAAaW6BzCpQsd40K9e3cxkIpFlg/3wu55CY4RKyzeDz59ZyWO/oLfkS93H6Bsu93EBIc5a4cz6GE6stoAYf4gQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-x64-gnu": {
+      "dev": true,
+      "integrity": "sha512-HkIOZn435tTnyQBjlXojU32zLcbX+AWOag/t0qezkcOgoSuh5MH3R0dZha1wp9TSFizyq4L2lPij/BlUvaDz9A==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-x64-msvc": {
+      "dev": true,
+      "integrity": "sha512-X7FT0rNtt+BsMBV4A3pIK2TRbyfS1LwslTz0qw7cThJ4FUQntijz4DdMpFHE+Xf3bs+L+v1wofO59bSFCNDvHA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@types/babel__core": {
+      "dev": true,
+      "integrity": "sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==",
+      "license": "MIT",
+      "version": "7.20.5"
+    },
+    "@types/babel__generator": {
+      "dev": true,
+      "integrity": "sha512-KQmpJ5FrfariHVkTg8oN3AGmEaJLXXLLHain6TMy2Y6P+Lak/Kjro0TZUsclHnNYxZVr9d96aPVJ4dj6nTQh2g==",
+      "license": "MIT",
+      "version": "7.27.1"
+    },
+    "@types/babel__template": {
+      "dev": true,
+      "integrity": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A==",
+      "license": "MIT",
+      "version": "7.4.4"
+    },
+    "@types/babel__traverse": {
+      "dev": true,
+      "integrity": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==",
+      "license": "MIT",
+      "version": "7.28.0"
+    },
+    "@types/estree": {
+      "dev": true,
+      "integrity": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==",
+      "license": "MIT",
+      "version": "1.0.11"
+    },
+    "@types/node": {
+      "dev": true,
+      "integrity": "sha512-lX7HFZeHf4QG/J7tBZqrCAXwz9J5RD56Y6MpP0eJkka8p+K0RY/yBTW7CYFJ4VGCclxqOLKmiGP5juQc6MKgcw==",
+      "license": "MIT",
+      "version": "22.15.3"
+    },
+    "@types/react": {
+      "dev": true,
+      "integrity": "sha512-MWtvHrGZLFttgeEj28VXHxpmwYbor/ATPYbBfSFZEIRK0ecCFLl2Qo55z52Hss+UV9CRN7trSeq1zbgx7YDWWg==",
+      "license": "MIT",
+      "version": "19.2.7"
+    },
+    "@types/react-dom": {
+      "dev": true,
+      "integrity": "sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "@vitejs/plugin-react": {
+      "dev": true,
+      "integrity": "sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==",
+      "license": "MIT",
+      "version": "4.7.0"
+    },
+    "axe-core": {
+      "dev": true,
+      "integrity": "sha512-BASOg+YwO2C+346x3LZOeoovTIoTrRqEsqMa6fmfAV0P+U9mFr9NsyOEpiYvFjbc64NMrSswhV50WdXzdb/Z5A==",
+      "license": "MPL-2.0",
+      "version": "4.11.1"
+    },
+    "baseline-browser-mapping": {
+      "dev": true,
+      "integrity": "sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==",
+      "license": "Apache-2.0",
+      "version": "2.11.44"
+    },
+    "browserslist": {
+      "dev": true,
+      "integrity": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==",
+      "license": "MIT",
+      "version": "4.29.6"
+    },
+    "caniuse-lite": {
+      "dev": true,
+      "integrity": "sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==",
+      "license": "CC-BY-4.0",
+      "version": "1.0.30001832"
+    },
+    "convert-source-map": {
+      "dev": true,
+      "integrity": "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==",
+      "license": "MIT",
+      "version": "2.0.0"
+    },
+    "csstype": {
+      "dev": true,
+      "integrity": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==",
+      "license": "MIT",
+      "version": "3.2.4"
+    },
+    "debug": {
+      "dev": true,
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "license": "MIT",
+      "version": "4.4.3"
+    },
+    "electron-to-chromium": {
+      "dev": true,
+      "integrity": "sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==",
+      "license": "ISC",
+      "version": "1.5.506"
+    },
+    "esbuild": {
+      "dev": true,
+      "integrity": "sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==",
+      "license": "MIT",
+      "version": "0.25.12"
+    },
+    "escalade": {
+      "dev": true,
+      "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+      "license": "MIT",
+      "version": "3.2.0"
+    },
+    "fdir": {
+      "dev": true,
+      "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==",
+      "license": "MIT",
+      "version": "6.5.0"
+    },
+    "fsevents": {
+      "dev": true,
+      "integrity": "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "2.3.2"
+    },
+    "gensync": {
+      "dev": true,
+      "integrity": "sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==",
+      "license": "MIT",
+      "version": "1.0.0-beta.2"
+    },
+    "js-tokens": {
+      "dev": true,
+      "integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
+      "license": "MIT",
+      "version": "4.0.0"
+    },
+    "jsesc": {
+      "dev": true,
+      "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
+      "license": "MIT",
+      "version": "3.1.0"
+    },
+    "json5": {
+      "dev": true,
+      "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==",
+      "license": "MIT",
+      "version": "2.2.3"
+    },
+    "lru-cache": {
+      "dev": true,
+      "integrity": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==",
+      "license": "ISC",
+      "version": "5.1.1"
+    },
+    "lucide-react": {
+      "integrity": "sha512-6koYRhnM2N0GGZIdXzSeiNwguv1gt/FAjZOiPl76roBi3xKEXa4WmfpxgQwTTL4KipXjefrnf3oV4IsYhi4JFA==",
+      "license": "ISC",
+      "version": "0.468.0"
+    },
+    "ms": {
+      "dev": true,
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "license": "MIT",
+      "version": "2.1.3"
+    },
+    "nanoid": {
+      "dev": true,
+      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+      "license": "MIT",
+      "version": "3.3.20"
+    },
+    "node-releases": {
+      "dev": true,
+      "integrity": "sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==",
+      "license": "MIT",
+      "version": "2.0.69"
+    },
+    "picocolors": {
+      "dev": true,
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+      "license": "ISC",
+      "version": "1.1.1"
+    },
+    "picomatch": {
+      "dev": true,
+      "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==",
+      "license": "MIT",
+      "version": "4.0.7"
+    },
+    "pixelmatch": {
+      "dev": true,
+      "integrity": "sha512-1wrVzJ2STrpmONHKBy228LM1b84msXDUoAzVEl0R8Mz4Ce6EPr+IVtxm8+yvrqLYMHswREkjYFaMxnyGnaY3Ng==",
+      "license": "ISC",
+      "version": "7.1.0"
+    },
+    "playwright": {
+      "dev": true,
+      "integrity": "sha512-vA30H8Nvkq/cPBnNw4Q8TWz1EJyqgpuinBcHET0YVJVFldr8JDNiU9LaWAE1KqSkRYazuaBhTpB5ZzShOezQ6A==",
+      "license": "Apache-2.0",
+      "version": "1.58.2"
+    },
+    "playwright-core": {
+      "dev": true,
+      "integrity": "sha512-yZkEtftgwS8CsfYo7nm0KE8jsvm6i/PTgVtB8DL726wNf6H2IMsDuxCpJj59KDaxCtSnrWan2AeDqM7JBaultg==",
+      "license": "Apache-2.0",
+      "version": "1.58.2"
+    },
+    "pngjs": {
+      "dev": true,
+      "integrity": "sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==",
+      "license": "MIT",
+      "version": "7.0.0"
+    },
+    "postcss": {
+      "dev": true,
+      "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+      "license": "MIT",
+      "version": "8.5.35"
+    },
+    "react": {
+      "integrity": "sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "react-dom": {
+      "integrity": "sha512-yELu4WmLPw5Mr/lmeEpox5rw3RETacE++JgHqQzd2dg+YbJuat3jH4ingc+WPZhxaoFzdv9y33G+F7Nl5O0GBg==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "react-refresh": {
+      "dev": true,
+      "integrity": "sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ==",
+      "license": "MIT",
+      "version": "0.17.0"
+    },
+    "rollup": {
+      "dev": true,
+      "integrity": "sha512-6+idIKZmqEkR8ELcsr4nQJ9oGkfEaBGPaEsw3GsFup8xJU70JVPaC0g8gFjyOmF202cpa0EtcuYN8azhxNizVA==",
+      "license": "MIT",
+      "version": "4.70.2"
+    },
+    "scheduler": {
+      "integrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==",
+      "license": "MIT",
+      "version": "0.27.0"
+    },
+    "semver": {
+      "dev": true,
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
+      "license": "ISC",
+      "version": "6.3.2"
+    },
+    "source-map-js": {
+      "dev": true,
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+      "license": "BSD-3-Clause",
+      "version": "1.3.0"
+    },
+    "tinyglobby": {
+      "dev": true,
+      "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==",
+      "license": "MIT",
+      "version": "0.2.17"
+    },
+    "typescript": {
+      "dev": true,
+      "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+      "license": "Apache-2.0",
+      "version": "5.9.3"
+    },
+    "undici-types": {
+      "dev": true,
+      "integrity": "sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==",
+      "license": "MIT",
+      "version": "6.21.0"
+    },
+    "update-browserslist-db": {
+      "dev": true,
+      "integrity": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==",
+      "license": "MIT",
+      "version": "1.4.0"
+    },
+    "vite": {
+      "dev": true,
+      "integrity": "sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==",
+      "license": "MIT",
+      "version": "6.4.6"
+    },
+    "vite/node_modules/fsevents": {
+      "dev": true,
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "2.3.3"
+    },
+    "yallist": {
+      "dev": true,
+      "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==",
+      "license": "ISC",
+      "version": "3.1.1"
+    }
+  },
+  "licenses": {
+    "EIA survey prices": "U.S. federal public domain",
+    "Inter": "OFL-1.1",
+    "PTAX": "ODbL-1.0",
+    "USDA government series": "U.S. federal public domain",
+    "included_data_projections": "CC-BY-4.0 where derived from the attributed datasets",
+    "lucide-react": "ISC",
+    "project": "MIT",
+    "react": "MIT",
+    "react-dom": "MIT",
+    "scheduler": "MIT"
+  },
+  "packages": [
+    {
+      "bytes": 1700386,
+      "file": "optimizer-workspace-static-v0.6.0.zip",
+      "inventory": {
+        "ATTRIBUTION.md": "57703eb11130d44a3773679c9797a491df28f986b23b6a72d966628a73847320",
+        "LICENSE": "2afcca398778104fbca5e087b9a67e9e3645430130f1583ba8605c4f437dbd4f",
+        "RELEASE.json": "acb09e4222510487dec2980c472345d03c959ab0c60a15be95cae747abb87913",
+        "SITE-SHA256SUMS": "22174d05aeadf09c1d1074ee0652df3dfcf499383f900c34ff2b4f109e196269",
+        "THIRD-PARTY-LICENSES.txt": "eba11dfc6b794bb6a65fd3010b58e913b20eabf956bae7215417bb736e687c18",
+        "assets/analysis-BZX0aCNt.js": "9d47eef7bc949d0397453561e265a0ac84eadd386267f1384ed8c0308ad7929f",
+        "assets/charts-g0Pv21eJ.js": "e8c3c219c76a01e1be6f9f924e9f4cd05b8214fe3e5fde4c78162f6aa91bc3d1",
+        "assets/common-SDIwYDNv.js": "a5d13f6970a33cb976bacf5ed3893da4de241a9baaad1ad901d2d77c0522e306",
+        "assets/data-D1DHUWU-.js": "be819fe2bcb8cec7d219aaf63e5cd99b828b7a06943f53e63258fc92728bf81c",
+        "assets/decision-BPyCsWrD.js": "3e3e04c21f7e13d6cf754a2d908e026843b68f5fe3fcd4c0c64a5a6ac41a0988",
+        "assets/disruption-DAaxGIpS.js": "33f1a442ec7fe7b818ec62753de3e17c9ae9920dde0d10ae92b88dc2ecd0fc71",
+        "assets/documentation-C1VVa8Il.js": "70761b040d2df4f85dc08f235eed2e944c24301d4ea76661df422eac1cfca0dd",
+        "assets/flexibility-2dM6Qqh_.js": "55bdbbfc4cf281bb72f270afca0214e4f5a630a17582553dc28233748de812ef",
+        "assets/forecast-chart-Cu1qsGxX.js": "3ed111ed1fadf3d08ac949ed8ef258f09352484946dac01bd9bd1558e9d94f23",
+        "assets/frontier-CNFXoBdg.js": "4fe6e9d128f43f26c8f460f249276b8ee12c37e27c6eca05cf3c3d4438c64e68",
+        "assets/gantt-C6hKgYYg.js": "6aac5f531d7ad8e5d830465a24c44af9ec8c5b6a489bdc5ec2ce6334eff3e497",
+        "assets/historical-C6oBUpQn.js": "3c40625f8331435431fe2b30d224d60045aff617f3de1f4ece2a0d5d3ced4ced",
+        "assets/index-CiC9q-aj.js": "4a1d52d09ebffe76a8fb966fdee0363d949f307442f3509a2da629dfbe01680a",
+        "assets/index-SJSVoOoh.css": "77fcf5a3d0a7e801e88c5689c2b65a6a2ec4709e0555f94eccfda4c1e994fb28",
+        "assets/industrial-CZq7N97k.js": "798d9476f229d12bb415a5e67f0d182c05f45326a5b270e960a83d290ebaefd1",
+        "assets/inter-latin-Dx4kXJAl.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+        "assets/network-DYoUHuXD.js": "5541c7dc40235da2a500ba39e5705e71d97c781bee144261bf112c14c286f720",
+        "assets/overview-wN61G0td.js": "77f88fe09acc8caaed3e5bdfd387a6aad74b74ecbaa69735f8c000f91206b6ea",
+        "assets/predictive-Dq-O1Lxc.js": "699c16e7cf20efde289a5ee28c79506ed418eb876823f9976722c484ff73ef23",
+        "assets/research-details-CIa4kdOy.js": "1de26982867ea08193288944e235f12bb8c273ffa25e42147359829943f4c20e",
+        "assets/risk-C4wrf88A.js": "802edd33f1e0a374f1316a29890556239ef9fb6178b1d3665a231ddc6128d5f7",
+        "assets/ui-CtXPVIT8.js": "26325d919966a5c9346ec115b19904084ae08f9d251bd3af70e91b20625a4db5",
+        "assets/workspace-DAAXntEa.css": "2181fed86c7dde54e9e9d7eb4c46fae5562e3bd8b4c22eadbdfcee7fdc26ece1",
+        "assets/workspace-x_9hk_2W.js": "c1290f440ea153912a283705c4fbace82fac4a930f126c4dd65b323908fdb97e",
+        "brief.json": "b3eb9471850ff4600102bf77c3c9aec34054e799b7b8396db3e66e6cd19fce1e",
+        "index.html": "2a56de5ea5846af266c6cdaf6a0beee72bf755172b70f1348224e8ba11ec67e3",
+        "industrial.json": "2c124e790574e98e1350b726adf896243e623efa15f708c4b7142363ed0193d9",
+        "manifest.json": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+        "market/NOTICE.txt": "ced6d885d516d5de34be64b454662a5773204a84394df2b6c4a97d71794f901b",
+        "market/agriculture-f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998.json": "f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998",
+        "market/manifest.json": "e7543155a9ae5224c665e96f35c93e708c675bd48b7505d986f72d30f350579f",
+        "market/ptax-391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901.json": "391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901",
+        "market/survey-9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd.json": "9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd",
+        "predictive.json": "4dd2e5a7a05850d99c8cc0514a8baa36ee217f3e1889ba25c9e4174c52fc6e62",
+        "research.json": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a",
+        "strategy/development.json": "641a1f68998101e6e176328aab2063b6e40e2d337814e0df4c1d5cf0ad9450c1",
+        "strategy/evidence.json": "23836510267c37e94dcc280c9d32f75413a6ee60625c433ec7807759d00a1f18",
+        "strategy/historical.json": "5ded9e0fe9efe8bc6c5441444e2d3dbd33cf431f0a4ec6e5f6291874cbecb3f6",
+        "strategy/inter-OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+        "strategy/network.json": "2d45884fdc1bb7c64d02ce580d2d1b61f73e92eeba3dc3501ba02bbf8fe37744",
+        "strategy/overview.json": "a44d802a2ebe4ec526203675ce31d085344d0d73273a4a363ac3cd0e7e7b6096"
+      },
+      "members": 46,
+      "sha256": "4abeab7b54656487ca20cabc5f88bf7651e5e40b7751e00f3d5c810a769e76d0"
+    }
+  ],
+  "snapshot_manifest_sha256": "e7543155a9ae5224c665e96f35c93e708c675bd48b7505d986f72d30f350579f",
+  "zip_encoding": "ZIP_STORED"
+}

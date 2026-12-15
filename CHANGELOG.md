@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.0
+
+- Publish the planning workstation with 22 routes, eight qualified market series and two fixed-quantity cost scenarios.
+- Improve mobile market and cost readouts, preserve the frozen evidence, and ship reproducible static and source archives.
+- Keep February and December 2027 PTAX conversions blocked while special bulletin terms remain unverified.
+
 ## 0.4.0 · 2026-12-11
 
 - Published the unified planning workspace with 17 destinations, one grouped navigation and light and dark themes.
