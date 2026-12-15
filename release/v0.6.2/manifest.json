@@ -1,0 +1,1101 @@
+{
+  "application": {
+    "publication_authorized": false,
+    "status": "stable",
+    "version": "v0.6.2"
+  },
+  "frontend_dependencies": {
+    "@babel/code-frame": {
+      "dev": true,
+      "integrity": "sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/compat-data": {
+      "dev": true,
+      "integrity": "sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/core": {
+      "dev": true,
+      "integrity": "sha512-NX8UhmsppfWGTOgqJBs5XF4NopcF8/7kKvFm+1DieVDt+58Jg/rzHkERYvnipkQ/CaYuDlMOY0XpHLQuiAIRPw==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/generator": {
+      "dev": true,
+      "integrity": "sha512-P2hbWVD3zUH/mqEj1AfNmyVcyWsSlTP1UyEIY9rd1fGjtapJR07DHIOvAGvDsgownmx/TUGK47MB1hbl3hIf7g==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/helper-compilation-targets": {
+      "dev": true,
+      "integrity": "sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-globals": {
+      "dev": true,
+      "integrity": "sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-module-imports": {
+      "dev": true,
+      "integrity": "sha512-bLxkfvUEHeWShbadKTm7EfDCkosXZh6PjWEa9bYiCuob24c0nm388ara2Hz6KisGaXe+XCsi6VyfJNSJjeUUwg==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-module-transforms": {
+      "dev": true,
+      "integrity": "sha512-eY/pAYlV7pC5biPmW0M7fDqv1D+opqI0Ioa6OQeg0AV3465b8K8g9I9fvZIV11u35f7jU6q5RXYlUD6k4QLC3w==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-plugin-utils": {
+      "dev": true,
+      "integrity": "sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxPhPyehcarNv5Pyq5hutWmTVXd0XIPaI749vUIJ+vxG6KYWoVExn+lg==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-string-parser": {
+      "dev": true,
+      "integrity": "sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-validator-identifier": {
+      "dev": true,
+      "integrity": "sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helper-validator-option": {
+      "dev": true,
+      "integrity": "sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/helpers": {
+      "dev": true,
+      "integrity": "sha512-osRuTm8SyA/jYg/+FlamAvYnCxFI89Br9nFOzDCCQrhS7pa/Z017V4E539cQux5AWtbFm4Od2SAqBAbbX2dA4w==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/parser": {
+      "dev": true,
+      "integrity": "sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==",
+      "license": "MIT",
+      "version": "7.29.19"
+    },
+    "@babel/plugin-transform-react-jsx-self": {
+      "dev": true,
+      "integrity": "sha512-TL0hMc9xzy86VD31nUiwzd5otRAcyEPcsegCxolO0PvcXuH1v0kECe/UIznYFihpkvU5wg/jk4v0TTEFfm53fw==",
+      "license": "MIT",
+      "version": "7.29.7"
+    },
+    "@babel/plugin-transform-react-jsx-source": {
+      "dev": true,
+      "integrity": "sha512-06IyK09H3wi4cGbhDBwp5gUGo0IKtnYa8tyTiephirPCK6fbobVGiXMMI5zLQ4aKEYP3wZ3ArU44o+8KMrSG/Q==",
+      "license": "MIT",
+      "version": "7.29.7"
+    },
+    "@babel/template": {
+      "dev": true,
+      "integrity": "sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTukBJ9+63BijgMVeLj6mQ77FJb6YCZ4QBo6VjAk/yj4QnpKusTcBy6vA==",
+      "license": "MIT",
+      "version": "7.29.17"
+    },
+    "@babel/traverse": {
+      "dev": true,
+      "integrity": "sha512-4d9bEGBJqWmJAih7+fkSQQIzcnmzhXhk4Y7s3iBNj+EMBN/IkmX//3wa0HG0hH4vzf0oJfbqg0FWCmVn7rTFAQ==",
+      "license": "MIT",
+      "version": "7.29.18"
+    },
+    "@babel/types": {
+      "dev": true,
+      "integrity": "sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==",
+      "license": "MIT",
+      "version": "7.29.18"
+    },
+    "@esbuild/aix-ppc64": {
+      "dev": true,
+      "integrity": "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-arm": {
+      "dev": true,
+      "integrity": "sha512-VJ+sKvNA/GE7Ccacc9Cha7bpS8nyzVv0jdVgwNDaR4gDMC/2TTRc33Ip8qrNYUcpkOHUT5OZ0bUcNNVZQ9RLlg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-arm64": {
+      "dev": true,
+      "integrity": "sha512-6AAmLG7zwD1Z159jCKPvAxZd4y/VTO0VkprYy+3N2FtJ8+BQWFXU+OxARIwA46c5tdD9SsKGZ/1ocqBS/gAKHg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/android-x64": {
+      "dev": true,
+      "integrity": "sha512-5jbb+2hhDHx5phYR2By8GTWEzn6I9UqR11Kwf22iKbNpYrsmRB18aX/9ivc5cabcUiAT/wM+YIZ6SG9QO6a8kg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/darwin-arm64": {
+      "dev": true,
+      "integrity": "sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/darwin-x64": {
+      "dev": true,
+      "integrity": "sha512-HQ9ka4Kx21qHXwtlTUVbKJOAnmG1ipXhdWTmNXiPzPfWKpXqASVcWdnf2bnL73wgjNrFXAa3yYvBSd9pzfEIpA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/freebsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-gA0Bx759+7Jve03K1S0vkOu5Lg/85dou3EseOGUes8flVOGxbhDDh/iZaoek11Y8mtyKPGF3vP8XhnkDEAmzeg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/freebsd-x64": {
+      "dev": true,
+      "integrity": "sha512-TGbO26Yw2xsHzxtbVFGEXBFH0FRAP7gtcPE7P5yP7wGy7cXK2oO7RyOhL5NLiqTlBh47XhmIUXuGciXEqYFfBQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-arm": {
+      "dev": true,
+      "integrity": "sha512-lPDGyC1JPDou8kGcywY0YILzWlhhnRjdof3UlcoqYmS9El818LLfJJc3PXXgZHrHCAKs/Z2SeZtDJr5MrkxtOw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-arm64": {
+      "dev": true,
+      "integrity": "sha512-8bwX7a8FghIgrupcxb4aUmYDLp8pX06rGh5HqDT7bB+8Rdells6mHvrFHHW2JAOPZUbnjUpKTLg6ECyzvas2AQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-ia32": {
+      "dev": true,
+      "integrity": "sha512-0y9KrdVnbMM2/vG8KfU0byhUN+EFCny9+8g202gYqSSVMonbsCfLjUO+rCci7pM0WBEtz+oK/PIwHkzxkyharA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-loong64": {
+      "dev": true,
+      "integrity": "sha512-h///Lr5a9rib/v1GGqXVGzjL4TMvVTv+s1DPoxQdz7l/AYv6LDSxdIwzxkrPW438oUXiDtwM10o9PmwS/6Z0Ng==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-mips64el": {
+      "dev": true,
+      "integrity": "sha512-iyRrM1Pzy9GFMDLsXn1iHUm18nhKnNMWscjmp4+hpafcZjrr2WbT//d20xaGljXDBYHqRcl8HnxbX6uaA/eGVw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-ppc64": {
+      "dev": true,
+      "integrity": "sha512-9meM/lRXxMi5PSUqEXRCtVjEZBGwB7P/D4yT8UG/mwIdze2aV4Vo6U5gD3+RsoHXKkHCfSxZKzmDssVlRj1QQA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-riscv64": {
+      "dev": true,
+      "integrity": "sha512-Zr7KR4hgKUpWAwb1f3o5ygT04MzqVrGEGXGLnj15YQDJErYu/BGg+wmFlIDOdJp0PmB0lLvxFIOXZgFRrdjR0w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-s390x": {
+      "dev": true,
+      "integrity": "sha512-MsKncOcgTNvdtiISc/jZs/Zf8d0cl/t3gYWX8J9ubBnVOwlk65UIEEvgBORTiljloIWnBzLs4qhzPkJcitIzIg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/linux-x64": {
+      "dev": true,
+      "integrity": "sha512-uqZMTLr/zR/ed4jIGnwSLkaHmPjOjJvnm6TVVitAa08SLS9Z0VM8wIRx7gWbJB5/J54YuIMInDquWyYvQLZkgw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/netbsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-xXwcTq4GhRM7J9A8Gv5boanHhRa/Q9KLVmcyXHCTaM4wKfIpWkdXiMog/KsnxzJ0A1+nD+zoecuzqPmCRyBGjg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/netbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-Ld5pTlzPy3YwGec4OuHh1aCVCRvOXdH8DgRjfDy/oumVovmuSzWfnSJg+VtakB9Cm0gxNO9BzWkj6mtO1FMXkQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openbsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-fF96T6KsBo/pkQI950FARU9apGNTSlZGsv1jZBAlcLL1MLjLNIWPBkj5NlSz8aAzYKg+eNqknrUJ24QBybeR5A==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-MZyXUkZHjQxUvzK7rN8DJ3SRmrVrke8ZyRusHlP+kuwqTcfWLyqMOE3sScPPyeIXN/mDJIfGXvcMqCgYKekoQw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/openharmony-arm64": {
+      "dev": true,
+      "integrity": "sha512-rm0YWsqUSRrjncSXGA7Zv78Nbnw4XL6/dzr20cyrQf7ZmRcsovpcRBdhD43Nuk3y7XIoW2OxMVvwuRvk9XdASg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/sunos-x64": {
+      "dev": true,
+      "integrity": "sha512-3wGSCDyuTHQUzt0nV7bocDy72r2lI33QL3gkDNGkod22EsYl04sMf0qLb8luNKTOmgF/eDEDP5BFNwoBKH441w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-arm64": {
+      "dev": true,
+      "integrity": "sha512-rMmLrur64A7+DKlnSuwqUdRKyd3UE7oPJZmnljqEptesKM8wx9J8gx5u0+9Pq0fQQW8vqeKebwNXdfOyP+8Bsg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-ia32": {
+      "dev": true,
+      "integrity": "sha512-HkqnmmBoCbCwxUKKNPBixiWDGCpQGVsrQfJoVGYLPT41XWF8lHuE5N6WhVia2n4o5QK5M4tYr21827fNhi4byQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@esbuild/win32-x64": {
+      "dev": true,
+      "integrity": "sha512-alJC0uCZpTFrSL0CCDjcgleBXPnCrEAhTBILpeAp7M/OFgoqtAetfBzX0xM00MUsVVPpVjlPuMbREqnZCXaTnA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "0.25.12"
+    },
+    "@jridgewell/gen-mapping": {
+      "dev": true,
+      "integrity": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==",
+      "license": "MIT",
+      "version": "0.3.13"
+    },
+    "@jridgewell/remapping": {
+      "dev": true,
+      "integrity": "sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2fUC6xB43lueCjgxV4lffOCZCtYFiH6TNOX+tQKXx97T4IKHbhyHEQ==",
+      "license": "MIT",
+      "version": "2.3.5"
+    },
+    "@jridgewell/resolve-uri": {
+      "dev": true,
+      "integrity": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==",
+      "license": "MIT",
+      "version": "3.1.3"
+    },
+    "@jridgewell/sourcemap-codec": {
+      "dev": true,
+      "integrity": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==",
+      "license": "MIT",
+      "version": "1.6.0"
+    },
+    "@jridgewell/trace-mapping": {
+      "dev": true,
+      "integrity": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==",
+      "license": "MIT",
+      "version": "0.3.31"
+    },
+    "@rolldown/pluginutils": {
+      "dev": true,
+      "integrity": "sha512-+d0F4MKMCbeVUJwG96uQ4SgAznZNSq93I3V+9NHA4OpvqG8mRCpGdKmK8l/dl02h2CCDHwW2FqilnTyDcAnqjA==",
+      "license": "MIT",
+      "version": "1.0.0-beta.27"
+    },
+    "@rollup/rollup-android-arm-eabi": {
+      "dev": true,
+      "integrity": "sha512-t2ZuK7AkeKqvSJFy2O48RnHVSCap7dx8B6F4WX31qNixIzjA5W/6y8biD/TYzQIUS1RGXULS9aN/QTladNYvBg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-android-arm64": {
+      "dev": true,
+      "integrity": "sha512-jP0PcyRFimL5Nk7IUIfskwJUUTA27laEKbt354EEfr9kekXYK+0UbNdwlBDiyGjiU/ZGZ15ojlfnWxGwdko6DQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-android-x64": {
+      "dev": true,
+      "integrity": "sha512-oRZrsnMrE5a0kiXKpuPkHdRfyh+w/3hskWqBqkNeMHzfl8nclIro65G8qPaeOC/wAY6m7XyY05KqKB5jqVEM9g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-darwin-arm64": {
+      "dev": true,
+      "integrity": "sha512-SSb71kxLAJB3Vn7Va5DMkviXTWlUbpHIyzC3LsEbogNpmfPTXQ1REyUWvBVDi39R5Qic0OuVvGnJolvFDkTEgw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-darwin-x64": {
+      "dev": true,
+      "integrity": "sha512-rMqxfwXSb40YaUaK4hdLjHqueQ2l318ZZiqkpLF34jsLVEsFtEvqxaQd9FLIEQOn5tXbJq4stCHlIzwIectQGA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-freebsd-arm64": {
+      "dev": true,
+      "integrity": "sha512-k0cnYvbz44PjXrw14S1+4Q6qaEkYVo3XA6udL/OEh20g4lYA36E7KHeuOz4BNocfXgoj6Bj4tfTQ2xjBcN9d3w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-freebsd-x64": {
+      "dev": true,
+      "integrity": "sha512-F+yoIX6eYyAaNVq36UxCsl8U836xPPUKhtWzkMRVn6NJ3S0ayjoLk6/ulHt+tcLHnTTjjq6N41Cct/Xjt4OR3w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm-gnueabihf": {
+      "dev": true,
+      "integrity": "sha512-bNdH6+RTsUWe/VvRyllqLPaCR4yTe9IDRGRCghmOG+DU6AB8GoDmKzXk1ubX7mflMg+RrJac4lEfo2jtESvO6Q==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm-musleabihf": {
+      "dev": true,
+      "integrity": "sha512-8/i0QBmJPpo7ra6G+qrT1wonA6VOwlSLrco6omUAkO/t7h26KBt+QY8EJ+rkjl3abZXv+VepFFlDpIMPQpOz4w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm64-gnu": {
+      "dev": true,
+      "integrity": "sha512-7N0oODcfehRXWASTezdL9XyuhWW5i1r8oLXF35NjzZQ6ZN5ibLl6LhXXdWBp7c+HjHk/NX8I2KBNYeNC6CbN1g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-arm64-musl": {
+      "dev": true,
+      "integrity": "sha512-Et8LnMUk04f8yTmr/KRFb0oLdvXGWdgvX9Q5irj9DjSfTYskxNKL4pGGFyjixvEwliGfa9xV+MwLTnBLZWIYLA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-loong64-gnu": {
+      "dev": true,
+      "integrity": "sha512-lX8bDV1bXTnlcPfH8pNFsUQA1Tvv2I3tT4955LIfbeGOULC94YghMRX0QOggCLsMih/CrJ9iGX48GTHCdbGJTA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-loong64-musl": {
+      "dev": true,
+      "integrity": "sha512-c6LMfmO1YWzVUH7UYVuvDlwHwTa6viSp8oANofp/Dj/0/5r4qwGpoBMeIA8+aM3tKkigCHSj8VXud8LiLwfEdA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-ppc64-gnu": {
+      "dev": true,
+      "integrity": "sha512-hJplgP3RF5eHYL7KiXfbWifJLkKps6Pu520lW8BzAtXlbzjf0IieSwOeF6ox9vrvJNfmwLoWcoc3rOTgKvT+qA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-ppc64-musl": {
+      "dev": true,
+      "integrity": "sha512-DRilJxV94TEQrSQffjjlW/KlgTjkQULqAp2cxhqgXgfm7Mhzy6KpKIsDMLBkKscbvFo/PQH5TUsSZqlPna478g==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-riscv64-gnu": {
+      "dev": true,
+      "integrity": "sha512-x/Ue14TIOJmUvggQ+feDEqqgl/8ZW6gxyu7O4SU8hepVTQxdOzDh2ZQ5UVPtnKW7V1I9ht2Wkj8byq9r6rOmZw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-riscv64-musl": {
+      "dev": true,
+      "integrity": "sha512-3Taz86JM+x34Zf+BJuPHRwMYLJCjaGDlF3gJ9LbX0xnkccKnEyKXbdqkBED77ycb+PRzJ+S69dupqXafjA6ofg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-s390x-gnu": {
+      "dev": true,
+      "integrity": "sha512-da6V4yX6vkGnOc+WoXzUeM4iRegANMay6avayeqbJpollnFjtZP7B5yJ5t1uf8XOW92dy123qY2p+HSqIN9qYA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-x64-gnu": {
+      "dev": true,
+      "integrity": "sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-linux-x64-musl": {
+      "dev": true,
+      "integrity": "sha512-uhtiRvJqcPLps5d/TvZYrABzf4ZRmJf3iTxy5cvTK1PtoQpGQ6EWiYobTEDm1eeCV9JkUbw/aP4hnH1fgbQDMA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-openbsd-x64": {
+      "dev": true,
+      "integrity": "sha512-Bza72d37IuR+udHsNpFsWkKbN5p1/31F7+TGNs5hTaEs1WUMz/eqiOqE1biRbN3UI6aFwTlEhzimm1zBPbV/1Q==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-openharmony-arm64": {
+      "dev": true,
+      "integrity": "sha512-GvguwhdgW8jvTalttw70lDBA9Jtv3QFtx0jwuXVBVE9OlWYsF11ZruXzt0+3sGvYvoO6+cpHUyf3NuZrQOMw2w==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-arm64-msvc": {
+      "dev": true,
+      "integrity": "sha512-TtDhsLymrOifQgi/U36WI2R0wJp9/HghVfOu8C/OV8VB3Ovx3vhZ3DkZjk+oSzI7e43tO17TMyAFfHiQaBpWHg==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-ia32-msvc": {
+      "dev": true,
+      "integrity": "sha512-ZAAaW6BzCpQsd40K9e3cxkIpFlg/3wu55CY4RKyzeDz59ZyWO/oLfkS93H6Bsu93EBIc5a4cz6GE6stoAYf4gQ==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-x64-gnu": {
+      "dev": true,
+      "integrity": "sha512-HkIOZn435tTnyQBjlXojU32zLcbX+AWOag/t0qezkcOgoSuh5MH3R0dZha1wp9TSFizyq4L2lPij/BlUvaDz9A==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@rollup/rollup-win32-x64-msvc": {
+      "dev": true,
+      "integrity": "sha512-X7FT0rNtt+BsMBV4A3pIK2TRbyfS1LwslTz0qw7cThJ4FUQntijz4DdMpFHE+Xf3bs+L+v1wofO59bSFCNDvHA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "4.70.2"
+    },
+    "@types/babel__core": {
+      "dev": true,
+      "integrity": "sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==",
+      "license": "MIT",
+      "version": "7.20.5"
+    },
+    "@types/babel__generator": {
+      "dev": true,
+      "integrity": "sha512-KQmpJ5FrfariHVkTg8oN3AGmEaJLXXLLHain6TMy2Y6P+Lak/Kjro0TZUsclHnNYxZVr9d96aPVJ4dj6nTQh2g==",
+      "license": "MIT",
+      "version": "7.27.1"
+    },
+    "@types/babel__template": {
+      "dev": true,
+      "integrity": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyowRwVMzhYhBCONbW8PUsg4lkFMrhgZhUe5z3L3MiLDuvyJ/CaPa2A8A==",
+      "license": "MIT",
+      "version": "7.4.4"
+    },
+    "@types/babel__traverse": {
+      "dev": true,
+      "integrity": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==",
+      "license": "MIT",
+      "version": "7.28.0"
+    },
+    "@types/estree": {
+      "dev": true,
+      "integrity": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==",
+      "license": "MIT",
+      "version": "1.0.11"
+    },
+    "@types/node": {
+      "dev": true,
+      "integrity": "sha512-lX7HFZeHf4QG/J7tBZqrCAXwz9J5RD56Y6MpP0eJkka8p+K0RY/yBTW7CYFJ4VGCclxqOLKmiGP5juQc6MKgcw==",
+      "license": "MIT",
+      "version": "22.15.3"
+    },
+    "@types/react": {
+      "dev": true,
+      "integrity": "sha512-MWtvHrGZLFttgeEj28VXHxpmwYbor/ATPYbBfSFZEIRK0ecCFLl2Qo55z52Hss+UV9CRN7trSeq1zbgx7YDWWg==",
+      "license": "MIT",
+      "version": "19.2.7"
+    },
+    "@types/react-dom": {
+      "dev": true,
+      "integrity": "sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "@vitejs/plugin-react": {
+      "dev": true,
+      "integrity": "sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==",
+      "license": "MIT",
+      "version": "4.7.0"
+    },
+    "axe-core": {
+      "dev": true,
+      "integrity": "sha512-BASOg+YwO2C+346x3LZOeoovTIoTrRqEsqMa6fmfAV0P+U9mFr9NsyOEpiYvFjbc64NMrSswhV50WdXzdb/Z5A==",
+      "license": "MPL-2.0",
+      "version": "4.11.1"
+    },
+    "baseline-browser-mapping": {
+      "dev": true,
+      "integrity": "sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==",
+      "license": "Apache-2.0",
+      "version": "2.11.44"
+    },
+    "browserslist": {
+      "dev": true,
+      "integrity": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==",
+      "license": "MIT",
+      "version": "4.29.6"
+    },
+    "caniuse-lite": {
+      "dev": true,
+      "integrity": "sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==",
+      "license": "CC-BY-4.0",
+      "version": "1.0.30001832"
+    },
+    "convert-source-map": {
+      "dev": true,
+      "integrity": "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==",
+      "license": "MIT",
+      "version": "2.0.0"
+    },
+    "csstype": {
+      "dev": true,
+      "integrity": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==",
+      "license": "MIT",
+      "version": "3.2.4"
+    },
+    "debug": {
+      "dev": true,
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "license": "MIT",
+      "version": "4.4.3"
+    },
+    "electron-to-chromium": {
+      "dev": true,
+      "integrity": "sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==",
+      "license": "ISC",
+      "version": "1.5.506"
+    },
+    "esbuild": {
+      "dev": true,
+      "integrity": "sha512-bbPBYYrtZbkt6Os6FiTLCTFxvq4tt3JKall1vRwshA3fdVztsLAatFaZobhkBC8/BrPetoa0oksYoKXoG4ryJg==",
+      "license": "MIT",
+      "version": "0.25.12"
+    },
+    "escalade": {
+      "dev": true,
+      "integrity": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==",
+      "license": "MIT",
+      "version": "3.2.0"
+    },
+    "fdir": {
+      "dev": true,
+      "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==",
+      "license": "MIT",
+      "version": "6.5.0"
+    },
+    "fsevents": {
+      "dev": true,
+      "integrity": "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==",
+      "license": "MIT",
+      "optional": true,
+      "version": "2.3.2"
+    },
+    "gensync": {
+      "dev": true,
+      "integrity": "sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==",
+      "license": "MIT",
+      "version": "1.0.0-beta.2"
+    },
+    "js-tokens": {
+      "dev": true,
+      "integrity": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==",
+      "license": "MIT",
+      "version": "4.0.0"
+    },
+    "jsesc": {
+      "dev": true,
+      "integrity": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==",
+      "license": "MIT",
+      "version": "3.1.0"
+    },
+    "json5": {
+      "dev": true,
+      "integrity": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==",
+      "license": "MIT",
+      "version": "2.2.3"
+    },
+    "lru-cache": {
+      "dev": true,
+      "integrity": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==",
+      "license": "ISC",
+      "version": "5.1.1"
+    },
+    "lucide-react": {
+      "integrity": "sha512-6koYRhnM2N0GGZIdXzSeiNwguv1gt/FAjZOiPl76roBi3xKEXa4WmfpxgQwTTL4KipXjefrnf3oV4IsYhi4JFA==",
+      "license": "ISC",
+      "version": "0.468.0"
+    },
+    "ms": {
+      "dev": true,
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "license": "MIT",
+      "version": "2.1.3"
+    },
+    "nanoid": {
+      "dev": true,
+      "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+      "license": "MIT",
+      "version": "3.3.20"
+    },
+    "node-releases": {
+      "dev": true,
+      "integrity": "sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==",
+      "license": "MIT",
+      "version": "2.0.69"
+    },
+    "picocolors": {
+      "dev": true,
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==",
+      "license": "ISC",
+      "version": "1.1.1"
+    },
+    "picomatch": {
+      "dev": true,
+      "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==",
+      "license": "MIT",
+      "version": "4.0.7"
+    },
+    "pixelmatch": {
+      "dev": true,
+      "integrity": "sha512-1wrVzJ2STrpmONHKBy228LM1b84msXDUoAzVEl0R8Mz4Ce6EPr+IVtxm8+yvrqLYMHswREkjYFaMxnyGnaY3Ng==",
+      "license": "ISC",
+      "version": "7.1.0"
+    },
+    "playwright": {
+      "dev": true,
+      "integrity": "sha512-vA30H8Nvkq/cPBnNw4Q8TWz1EJyqgpuinBcHET0YVJVFldr8JDNiU9LaWAE1KqSkRYazuaBhTpB5ZzShOezQ6A==",
+      "license": "Apache-2.0",
+      "version": "1.58.2"
+    },
+    "playwright-core": {
+      "dev": true,
+      "integrity": "sha512-yZkEtftgwS8CsfYo7nm0KE8jsvm6i/PTgVtB8DL726wNf6H2IMsDuxCpJj59KDaxCtSnrWan2AeDqM7JBaultg==",
+      "license": "Apache-2.0",
+      "version": "1.58.2"
+    },
+    "pngjs": {
+      "dev": true,
+      "integrity": "sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==",
+      "license": "MIT",
+      "version": "7.0.0"
+    },
+    "postcss": {
+      "dev": true,
+      "integrity": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==",
+      "license": "MIT",
+      "version": "8.5.35"
+    },
+    "react": {
+      "integrity": "sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "react-dom": {
+      "integrity": "sha512-yELu4WmLPw5Mr/lmeEpox5rw3RETacE++JgHqQzd2dg+YbJuat3jH4ingc+WPZhxaoFzdv9y33G+F7Nl5O0GBg==",
+      "license": "MIT",
+      "version": "19.2.3"
+    },
+    "react-refresh": {
+      "dev": true,
+      "integrity": "sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ==",
+      "license": "MIT",
+      "version": "0.17.0"
+    },
+    "rollup": {
+      "dev": true,
+      "integrity": "sha512-6+idIKZmqEkR8ELcsr4nQJ9oGkfEaBGPaEsw3GsFup8xJU70JVPaC0g8gFjyOmF202cpa0EtcuYN8azhxNizVA==",
+      "license": "MIT",
+      "version": "4.70.2"
+    },
+    "scheduler": {
+      "integrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==",
+      "license": "MIT",
+      "version": "0.27.0"
+    },
+    "semver": {
+      "dev": true,
+      "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
+      "license": "ISC",
+      "version": "6.3.2"
+    },
+    "source-map-js": {
+      "dev": true,
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+      "license": "BSD-3-Clause",
+      "version": "1.3.0"
+    },
+    "tinyglobby": {
+      "dev": true,
+      "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==",
+      "license": "MIT",
+      "version": "0.2.17"
+    },
+    "typescript": {
+      "dev": true,
+      "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+      "license": "Apache-2.0",
+      "version": "5.9.3"
+    },
+    "undici-types": {
+      "dev": true,
+      "integrity": "sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==",
+      "license": "MIT",
+      "version": "6.21.0"
+    },
+    "update-browserslist-db": {
+      "dev": true,
+      "integrity": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==",
+      "license": "MIT",
+      "version": "1.4.0"
+    },
+    "vite": {
+      "dev": true,
+      "integrity": "sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==",
+      "license": "MIT",
+      "version": "6.4.6"
+    },
+    "vite/node_modules/fsevents": {
+      "dev": true,
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "license": "MIT",
+      "optional": true,
+      "version": "2.3.3"
+    },
+    "yallist": {
+      "dev": true,
+      "integrity": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==",
+      "license": "ISC",
+      "version": "3.1.1"
+    }
+  },
+  "licenses": {
+    "EIA survey prices": "U.S. federal public domain",
+    "Inter": "OFL-1.1",
+    "PTAX": "ODbL-1.0",
+    "USDA government series": "U.S. federal public domain",
+    "included_data_projections": "CC-BY-4.0 where derived from the attributed datasets",
+    "lucide-react": "ISC",
+    "project": "MIT",
+    "react": "MIT",
+    "react-dom": "MIT",
+    "scheduler": "MIT"
+  },
+  "packages": [
+    {
+      "bytes": 1707178,
+      "file": "optimizer-workspace-static-v0.6.2.zip",
+      "inventory": {
+        "ATTRIBUTION.md": "57703eb11130d44a3773679c9797a491df28f986b23b6a72d966628a73847320",
+        "LICENSE": "2afcca398778104fbca5e087b9a67e9e3645430130f1583ba8605c4f437dbd4f",
+        "RELEASE.json": "28a6225e60fc2bd165a906b597845d764934409d96b13153664596b0a04c0d84",
+        "SITE-SHA256SUMS": "a8303175c0d8d80393ba0e464ea496f733ae35db94cb2971bcea441d62e02fc0",
+        "THIRD-PARTY-LICENSES.txt": "eba11dfc6b794bb6a65fd3010b58e913b20eabf956bae7215417bb736e687c18",
+        "assets/analysis-BZX0aCNt.js": "9d47eef7bc949d0397453561e265a0ac84eadd386267f1384ed8c0308ad7929f",
+        "assets/charts-MqqUQ4aE.js": "e7396be15d0a676a1590f750caa63a946fdf4e680645f811bf708812b1762a36",
+        "assets/common-m_Gr87e8.js": "218057e77cb9f7832249b9d5b0013ac1ed60a5702eaa24c8ca138be5158512b8",
+        "assets/data-D1DHUWU-.js": "be819fe2bcb8cec7d219aaf63e5cd99b828b7a06943f53e63258fc92728bf81c",
+        "assets/decision-GR0sHEpr.js": "09ade9b722545440ec36358bb3548dff3ee4c7afc5bc4d0ff51dedea7ed790fa",
+        "assets/disruption-C9IVv2K9.js": "8f7cf6d578b4a54a50d802204a9539f666d4e27c116a60d042d3f5dcd98f1c2d",
+        "assets/documentation-Dd7g3wLj.js": "a7078b74b74e82f5185cdfe90177565eafbd0a1e2ba6d2ecfe3d73da93644226",
+        "assets/flexibility-DOvQNhTr.js": "c53eee04520e9522d7cbd10ada47fce08d9978c5984b78e16cdd9844a07120ac",
+        "assets/forecast-chart-nfIEZ7DZ.js": "179446f235d846c8e5b496acd3a90b43032f591c1cc3138af1b304b2dfedf6ba",
+        "assets/frontier-D4n8FOMY.js": "77ac93dbcd0586b86b507c4b0f7f4eb727aee5c1b20f580ee42bf010d66bfb3f",
+        "assets/gantt-Btrd25P6.js": "34c062aa050b4f8d79fa8411204fde1fc78eec18d0cf5f58e5663be9acbda184",
+        "assets/historical-CRL5fOED.js": "4abd44a1a8fbb9b5522327eed9c1a326e2553afc7fa21d78ae65840e01a26352",
+        "assets/index-CoRY73il.css": "190118f78071cfe16790e87da563287293771e8422697c1c837840452e7298b8",
+        "assets/index-DuPm4UR3.js": "6f17c9361c3759debe4b937a267aeb137996a34e3c1746d102771362d4c01f5b",
+        "assets/industrial-BAdHT2Yr.js": "d89c6dd396e333117bd8491362e6d31d8bed6295c87afdfc30eeb28baba96299",
+        "assets/inter-latin-Dx4kXJAl.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+        "assets/network-BuaUpcVo.js": "92bc2e7eed9a8606391ef80a474a783756e6186bd978834eb54a27692f708529",
+        "assets/overview-YwwBdF59.js": "8e9f42e8232864e27e13a2fbbd286001565eccf0f69e98dee4e7158018e200a3",
+        "assets/predictive-uRWH8KP-.js": "c6e9834fdc76152afe01438114f0a7f21a0feec6862ffad354b25607cc972dbc",
+        "assets/research-details-CP3ngLcP.js": "47d19da41f2a7834a4dfd57f3b48d0c2ba1a4a3b1eb2c17c1cf987781cd56f67",
+        "assets/risk-DgZNfjTJ.js": "5504e7aa26727c1650e6ab54c33b519a3742562d9dad15c0e2618a436601266a",
+        "assets/ui-CeGu3JiB.js": "dd79c2bdb4b8df3984e459a4984210481e523f36299248dfaf205a4d0836e887",
+        "assets/workspace-BgrZnCEE.js": "c7f216df18950c5dda93217c01dd9f3908d2f349f9a196ad1b457a3f460427a2",
+        "assets/workspace-DAAXntEa.css": "2181fed86c7dde54e9e9d7eb4c46fae5562e3bd8b4c22eadbdfcee7fdc26ece1",
+        "brief.json": "b3eb9471850ff4600102bf77c3c9aec34054e799b7b8396db3e66e6cd19fce1e",
+        "index.html": "2cf5529349ba2111a7c7c9348e6936d98cdba072f263cb41d485c7166a3daceb",
+        "industrial.json": "2c124e790574e98e1350b726adf896243e623efa15f708c4b7142363ed0193d9",
+        "manifest.json": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+        "market/NOTICE.txt": "ced6d885d516d5de34be64b454662a5773204a84394df2b6c4a97d71794f901b",
+        "market/agriculture-f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998.json": "f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998",
+        "market/manifest.json": "e7543155a9ae5224c665e96f35c93e708c675bd48b7505d986f72d30f350579f",
+        "market/ptax-391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901.json": "391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901",
+        "market/survey-9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd.json": "9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd",
+        "predictive.json": "4dd2e5a7a05850d99c8cc0514a8baa36ee217f3e1889ba25c9e4174c52fc6e62",
+        "research.json": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a",
+        "strategy/development.json": "641a1f68998101e6e176328aab2063b6e40e2d337814e0df4c1d5cf0ad9450c1",
+        "strategy/evidence.json": "23836510267c37e94dcc280c9d32f75413a6ee60625c433ec7807759d00a1f18",
+        "strategy/historical.json": "5ded9e0fe9efe8bc6c5441444e2d3dbd33cf431f0a4ec6e5f6291874cbecb3f6",
+        "strategy/inter-OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+        "strategy/network.json": "2d45884fdc1bb7c64d02ce580d2d1b61f73e92eeba3dc3501ba02bbf8fe37744",
+        "strategy/overview.json": "a44d802a2ebe4ec526203675ce31d085344d0d73273a4a363ac3cd0e7e7b6096"
+      },
+      "members": 46,
+      "sha256": "1002949b1c20991fc7d22ec99918a449205e4cca2dbb988a5db108d6c2b396d6"
+    },
+    {
+      "bytes": 2899477,
+      "file": "optimizer-workspace-source-v0.6.2.zip",
+      "inventory": {
+        "ATTRIBUTION.md": "57703eb11130d44a3773679c9797a491df28f986b23b6a72d966628a73847320",
+        "LICENSE": "2afcca398778104fbca5e087b9a67e9e3645430130f1583ba8605c4f437dbd4f",
+        "README.md": "82113d19e3ee1a6b5cfeb7dcd2184cf13948980d05bd7423b4dfa7dad24655cd",
+        "RELEASE.json": "28a6225e60fc2bd165a906b597845d764934409d96b13153664596b0a04c0d84",
+        "SOURCE-SHA256SUMS": "ce4cbcd790ff02cfbdae0cbf423eddd7903a20774ab40102a46d3ac476942034",
+        "THIRD-PARTY-LICENSES.txt": "eba11dfc6b794bb6a65fd3010b58e913b20eabf956bae7215417bb736e687c18",
+        "dashboard/cases/evidence.js": "cb8eeaca9d61141307a57db5f57257277bf617b028268c2368dd96893c76842a",
+        "dashboard/inter-latin.woff2": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+        "dashboard/model.js": "6509d9b27c31b74e4454939c9f0e9983d761855f90f8844e055eb8f6a46f1f58",
+        "docs/benchmarks/round-018/oracles.json": "dfbcb9b78b5025cb03e7486dd60d0683ab3ebe56503d1c66ef8344c65b31035d",
+        "docs/release/v0.6.2/CHANGELOG.md": "474e7de43c92ef8774ee1631a07e2bd20482b2703ce4e4814f1e860a71bfe85e",
+        "docs/release/v0.6.2/DATA-SOURCES.md": "d91466972a2114ec8abe5f4f0db26f6062c5da5de8074b825399fca464cf62f5",
+        "docs/release/v0.6.2/METHODOLOGY.md": "bf63d453b1cfce01be11d8d9d99699ae69b54b8af46018358b02f48206b3146f",
+        "docs/release/v0.6.2/PTAX-CALENDAR.md": "0cbf0d2b44cf07fa23c5f37152e185a42347a2c1a1947b82ffa66619d643b657",
+        "docs/release/v0.6.2/RELEASE-NOTES.md": "b0c83c94306b09d67c3f9376a9cb38c7c13394d048f16a660706ae600edd7f15",
+        "docs/release/v0.6.2/REPRODUCTION.md": "aa95f390266d37f2af5daa6ed42921015c6d03ab751be6946fc981cc411c537c",
+        "docs/release/v0.6.2/screenshots/cost-exposure.webp": "39b304f97aabd6189a37973b5ed0ab612c36edf5e2d4f13d56d4339bc7632b4b",
+        "docs/release/v0.6.2/screenshots/market-monitor.webp": "36b46c32ff9c06cb0099acf2d89895b517b5b450e8ba59af8bc446fb6f9baecc",
+        "docs/release/v0.6.2/screenshots/production-schedule.webp": "e98e7a5acc16dc3cfc4404db96838b2dca6c7677c542b218009447258429da30",
+        "docs/research/industrial-datasets/012-b/beverage_check.py": "3b319c6dd508f0235be2ed1d74251241fe27a4fe1e71763695b8663cc40031ad",
+        "docs/research/industrial-datasets/012-b/construct_g17.py": "d036b1aed75ff0ce3bc8f68c22fd46095a1b12923ccea1598d45a8d07847259c",
+        "docs/research/industrial-datasets/012-b/fresh-sources.json": "7cd04b7b1ba098c0714de286d2fd979551946d1d07ae0f92601d7d6061a668d4",
+        "docs/research/industrial-datasets/012-b/fresh_acquire.py": "1f6ca71c4376c14197186a7725cd7d0cd47609306ececa5918f33d83b9d275f1",
+        "docs/research/industrial-datasets/012-b/fresh_features.py": "72d6fcc411e0a3680594356fd62412869ac1bd946777a870ab8e746f493805b8",
+        "docs/research/industrial-datasets/012-b/protocol.json": "a2886f63f29f846c85db72c82117cca711a838a1bc18fe457e8ddb3a7df4bacc",
+        "docs/research/industrial-datasets/012-b/timed_witness.py": "1c4a8784b55b3a48c7427b3cdecc9f0e22be523728d360728c7536b4a4960a92",
+        "docs/research/industrial-datasets/016-b/evidence_contract.py": "c750c9c610379e2d3d906a7dd1e5cec6b5870248327a080ade5bbadd11a45750",
+        "docs/research/industrial-datasets/016-b/forecast_data.py": "25e306e2c5dba259bf96dce97faf65a51302066333525ca97564822a4f977a9b",
+        "docs/research/industrial-datasets/016-b/forecast_models.py": "73f412e34488bd20497ea129db7feccf0cab7785de451b5129b87790d1cbc176",
+        "docs/research/industrial-datasets/016-b/protocol.json": "36c17fd5b71b9b8a221d56b3fd8801072e61e2c522d7ac5fdbbb494442ddeccf",
+        "docs/research/industrial-datasets/016-b/requirements.txt": "fb9a699995a05634bc74c7e9c747e7db4008f46ef55f1bb09d7b02e40e8b5fde",
+        "docs/research/industrial-datasets/016-b/run.py": "ecabcac1a88a90204bf65c735a8da860c5585d11443c7cb30c5e5828eac00caf",
+        "docs/research/industrial-datasets/016-b/verify_raw.py": "4071391d824258fd229a2b6417c2bbc7e7af5ca19c14d3ece8b4d43c705797d4",
+        "docs/research/industrial-datasets/017/design.py": "8bf61fc5890edd2653523f236b62f720171e6ca8c8763c7d35d979c85fdf20ac",
+        "docs/research/industrial-datasets/017/estimators.py": "c6122867120f573eb5ce515a2b1d51611b80863172c523033f5a2814e5745996",
+        "docs/research/industrial-datasets/017/evidence.py": "a586be287c3650ad168353445b220d6a7f39ac64e686134626eebae9bd70be9c",
+        "docs/research/industrial-datasets/017/panel.py": "4693276d2aa5d350ac4448cf7d29b78bbe778611b18f59eb4e2b3a35d5da1a19",
+        "docs/research/industrial-datasets/017/protocol.json": "d4e7432b05e923dabd234c5d991cc4c2d0bec2eb3f1ee07888b99d6b1f7396da",
+        "docs/research/industrial-datasets/017/replay.py": "f03fff199734a19575885fd9460d5c66d74b66dcdafd720c21b734b637b2b7f7",
+        "docs/research/industrial-datasets/017/requirements.txt": "f03f8694ccaa075afd74c494a1d716d9ae1b39891bdec3976310e21053cd1bca",
+        "docs/research/industrial-datasets/017/run.py": "08de3f396cf662ca67b65e6c487370a91b8481e07ac8270f970b0aa954aca730",
+        "docs/research/industrial-datasets/017/verify_raw.py": "584d1c56ca8440dbdb8f597fbc533a13dab05611bcbc1ab0354ed36c63d8b38d",
+        "docs/research/industrial-datasets/019/instances.json": "d13e69838e5d6fe35167b5cc5e62b6c05014c331372e765063a207f807538f53",
+        "docs/research/industrial-datasets/019/oracle.py": "59b298180f5abbaa3cc3eab29a41cbc2ad81b4020bc2615f67c34234b5049d63",
+        "docs/research/industrial-datasets/019/physical.py": "9afdc441b021b505f588cc70b20f67981103a1193099823d02d17db919f88df7",
+        "docs/research/industrial-datasets/019/protocol.json": "09020e2d09238c494399c2004ca85599ebbfe00d9b45865589945468f6228165",
+        "docs/research/industrial-datasets/019/requirements.txt": "74a49815ca6b7a410337d7e09e941f6ce786fa68b6cde47112fc17f4b1385662",
+        "docs/research/industrial-datasets/019/run.py": "2cbc2e33ee960653d26ba680d1bfb1a79ee0d9a7e68e98b02e138c5d4240158e",
+        "docs/research/industrial-datasets/019/search.py": "9bd19a3159c4a41e2f42ca0efb807073629a63fc5b5b74d9ac2c7749aa79bc90",
+        "docs/research/industrial-datasets/019/study.py": "0b575d7ab800a39fca6498b1bbc5a05460d58a7502026498d95aaf90edabdde7",
+        "docs/research/industrial-datasets/019/verify.py": "b3ec2222f5843617b6e38a4b45a2f6534d3e741000808059869876b4c936fc9a",
+        "docs/research/industrial-datasets/020/acceptance-forecast-protocol.json": "3dc65508c91db9ad9a9d29ae9db4a31c206a32e37435abd0b080d5000d9537f8",
+        "docs/research/industrial-datasets/020/acceptance_forecast.py": "0048e88b597140067e7536e4fb1ddead6cc6137b201de2be93e82718fe5277e5",
+        "docs/research/industrial-datasets/020/contract.py": "2cee261d99de5bbe22a95b68281ad98cf842fef6772d6fc3d006aca4111ceffd",
+        "docs/research/industrial-datasets/020/experiment.py": "df032ab8beabd3ffc7a52fa2be7d725eee6bd449930701a5ee06538c78d8fe22",
+        "docs/research/industrial-datasets/020/forecast.py": "8e099c27ee73050a95b48ce0fc0130d7122fb8eb29d9990aa4234bdf6bac7f41",
+        "docs/research/industrial-datasets/020/next-validation-protocol.json": "c64a6bfcfca07858313fd771d2076cdddfa10e0be351175e6f20f169b85ed72c",
+        "docs/research/industrial-datasets/020/operations.py": "efead014ef69861a390334363bda0e583c4c422235f026c627d875603b186c84",
+        "docs/research/industrial-datasets/020/optimizer.py": "d019612c9b24229a907903d3462108a6cb475dfa9f482e39d5c4db64de0c74cc",
+        "docs/research/industrial-datasets/020/protocol.json": "0823f310e6072c5d07fb7a43c5a712ca4b619d6b52586eaf34b881fea686b977",
+        "docs/research/industrial-datasets/020/requirements.txt": "e4afbde1c5892ea867a32be00105d22df01dabe2b58d06cc64b2648c2dfc9096",
+        "docs/research/industrial-datasets/020/verify.py": "7267587d661416001cc25626252db1b66d332c8c7f0820a8535bcf06ba3727c6",
+        "docs/research/industrial-datasets/021/campaign21.py": "a8faeebc6bf902fa7d6e5a3617a4ba6269d75b5eaaaf674fadf957f01df1cb81",
+        "docs/research/industrial-datasets/021/inputs21.py": "f0dd2c344fbb44e61c82a1ee6d10573df5167cf40c55f4c194c265f2ffe5ea2f",
+        "docs/research/industrial-datasets/021/joint21.py": "c3403d52cb26d13330bc6b28b2f2c09e89fa408f4140aa687d0997de93d0bd36",
+        "docs/research/industrial-datasets/021/risk21.py": "2fca42a86d073be9ec87f2698510b2273f7fce9f8ad4be0f1d5009c352e1acde",
+        "docs/research/industrial-datasets/021/scores21.py": "2e1aaa34acfc5f2509bbbb15265c552eb2053993ffa69b0508dd92d0cacbc79b",
+        "docs/research/industrial-datasets/021/trees21.py": "0f43e4202c71c65d9de09bf56016c2398395745df8e5a44e1bd5bd749a38253f",
+        "docs/research/industrial-datasets/021/verify21.py": "59af3dc9fe701af34c7aeb96ce7f1269a498504a6e862613a4865da194260579",
+        "frontend/evidence/ATTRIBUTION.md": "57703eb11130d44a3773679c9797a491df28f986b23b6a72d966628a73847320",
+        "frontend/evidence/LICENSE": "2afcca398778104fbca5e087b9a67e9e3645430130f1583ba8605c4f437dbd4f",
+        "frontend/evidence/brief.json": "b3eb9471850ff4600102bf77c3c9aec34054e799b7b8396db3e66e6cd19fce1e",
+        "frontend/evidence/frozen-strategy-model.js": "6509d9b27c31b74e4454939c9f0e9983d761855f90f8844e055eb8f6a46f1f58",
+        "frontend/evidence/industrial.json": "2c124e790574e98e1350b726adf896243e623efa15f708c4b7142363ed0193d9",
+        "frontend/evidence/manifest.json": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+        "frontend/evidence/predictive.json": "4dd2e5a7a05850d99c8cc0514a8baa36ee217f3e1889ba25c9e4174c52fc6e62",
+        "frontend/evidence/research.json": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a",
+        "frontend/evidence/strategy/development.json": "641a1f68998101e6e176328aab2063b6e40e2d337814e0df4c1d5cf0ad9450c1",
+        "frontend/evidence/strategy/evidence.json": "23836510267c37e94dcc280c9d32f75413a6ee60625c433ec7807759d00a1f18",
+        "frontend/evidence/strategy/historical.json": "5ded9e0fe9efe8bc6c5441444e2d3dbd33cf431f0a4ec6e5f6291874cbecb3f6",
+        "frontend/evidence/strategy/inter-OFL.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+        "frontend/evidence/strategy/network.json": "2d45884fdc1bb7c64d02ce580d2d1b61f73e92eeba3dc3501ba02bbf8fe37744",
+        "frontend/evidence/strategy/overview.json": "a44d802a2ebe4ec526203675ce31d085344d0d73273a4a363ac3cd0e7e7b6096",
+        "frontend/index.html": "98794b5c336ed2a6ce1a8d2c9452ac0fd67aa27c94fb88a980f5692649d3968c",
+        "frontend/market-release.json": "4e204a6e87483c31a4640bf6f3be051ded966f020e1dff6dade25437bb7aefb2",
+        "frontend/package-lock.json": "29253444f1cdaf6f2adacb868292412258cd712216c94e7f7aa2404c72850551",
+        "frontend/package.json": "5ffd8a9aec8db7e2330d10af2235174898d6ed8401dc5fb90e8e1ae485baefe9",
+        "frontend/release.json": "e324775e52aaf542305f4282f6acdb1f943036a7d0dfd3eef55db4aa2a526358",
+        "frontend/src/analysis.ts": "ccdd776b63538751d243a47d02c98734db81cd310bba1fbb22eff0ae16f2bc72",
+        "frontend/src/charts.tsx": "f53c966776171f510431f82d3bc95b6724a8c62775b54d555e86b3709a959193",
+        "frontend/src/data.ts": "0cc6ee759510b45be1e00fe717d3a3aba0bcfdbe29fd3c042038bce3497d2f4f",
+        "frontend/src/decision.tsx": "48a8d25f96a747dd01094e6aeacae4b303675083d4325d376f3cceee11147826",
+        "frontend/src/documentation.tsx": "b0a3d57e09afd59c71feef2236b22da619a8258c4a873e6702b7912ad995eeb9",
+        "frontend/src/evidence.ts": "4c0db3051f1bcdf086f329dfd6ef0072703a750b3f7a54e3d54cf4fef555b8c8",
+        "frontend/src/forecast-chart.tsx": "d43b0480740ef1f0c57e0e0b55a4238a64a9e9d7ad748f8745761f8a366bf057",
+        "frontend/src/gantt.tsx": "cea8dc20b3c9fa3a8483f6b6004c50817f498580249da0d307a77dd12425ce51",
+        "frontend/src/industrial.tsx": "6510ab5cb98f74676760e09583d1c49de84f40881fc61cda8cc719c43179ee38",
+        "frontend/src/main.tsx": "301025778cb39e63f48d3c0565732de123bdb2db507c83bc1a5b204a3b3ed695",
+        "frontend/src/market/charts.tsx": "c423f4304b709ed45567ad03f0d64b27cec85826c781a7136a0fa57b15f118e7",
+        "frontend/src/market/data.ts": "c15cb6a5b4e76c92dc7483f55dced3fe9c2b5eea707542a1ed3a4480121d5082",
+        "frontend/src/market/export.ts": "255044150d35e0e5ae3cc0216f346f440275f90008dc9c2e1979e414f8b8059a",
+        "frontend/src/market/exposure-summary.tsx": "ad450b96c308624b8cef5aaeb5359786abf939ecbd1120c960358cf13304aa86",
+        "frontend/src/market/exposure.tsx": "39b316b251bf1cfe2f98025f4c90957795933e9532354f2c0631abd22e77fac5",
+        "frontend/src/market/feed-exposure.tsx": "b754646048f4f63db5151210b2d09fa336b92ef94be0ccd1f740ad23114c9da6",
+        "frontend/src/market/feed-model.ts": "1417a940f2525f53c2f3ea77500d957fbb203967b7d3a319cb5f2fffd21cb0d7",
+        "frontend/src/market/history.tsx": "a57a0a880ddac0c00e706c212a575b35915d974c848fc11bb1e09b810fb84df0",
+        "frontend/src/market/market.css": "297855748684967d7cfb5f06604d4d7b3931abe8f440378448cd6e7e56f8a427",
+        "frontend/src/market/model.ts": "b1556f2eea8147c013c60058ee4ef3e46f6f13802f764dcc2c95bae08901eb90",
+        "frontend/src/market/ptax-coverage.tsx": "e09ad3a11532c953077bf4968a22bbdcd819a4ec4605e39cebde99e99f692c2a",
+        "frontend/src/market/workspace.tsx": "d29ae3e23776cbf5cdf2bdb5e735309b84753c22c0847b86aab3c19a5c781118",
+        "frontend/src/navigation.ts": "b6080b1360e914ca96e0bf13ed9f560da7e64649b5bbac150a7388b628615e3b",
+        "frontend/src/overview.tsx": "c827319a359609ca196fee8dfc8f53dc25056077e9794df9ba10834f84854e36",
+        "frontend/src/predictive.tsx": "0fc10d5a1288b1088db016d7577f3813d809c765d88c2dced46cd2533f33d99f",
+        "frontend/src/research-data.ts": "9e4449758c2cf37eec5367c8455da1d06ec4eec35fed7f6155012eac70dfe117",
+        "frontend/src/research-details.tsx": "8ef765d6a343eb20016e79c2d2be7d9f56f446a6f75d1a664d4ae117c4d47152",
+        "frontend/src/risk.tsx": "22a078f66031ccec46c370a90b4c29a1b0a493cf020d311b16309d77a143a532",
+        "frontend/src/strategy/common.tsx": "49b2e872a1c2790f25daac5a30aba77fe750308b3051ca48b703261dfcfd1960",
+        "frontend/src/strategy/disruption.tsx": "d0f2c249ac19b13f7d93ad937deb2fecbcb27fdfd40804b73a7b50f16cb37cc2",
+        "frontend/src/strategy/flexibility.tsx": "2eb755ebcce438da8ba26732708478e499e3aa1b6bc7a748ee269206b14197c4",
+        "frontend/src/strategy/frontier.tsx": "ab95936a332c948217369daf9f9fb934da9ff31a2e7807dd1dc003422ced07ab",
+        "frontend/src/strategy/historical.tsx": "e2569d1a6de6d9d4ba2b980465ff7891ae419e73c55f322cd1d549573133804d",
+        "frontend/src/strategy/network.tsx": "b1d98d50729511ccd50a1703e4a38bb61ab628852d441a9b2016dcef737729e8",
+        "frontend/src/theme.css": "39afbc30ae40ede7b313ed3ab875484f1301948cc99f6f9bf8f7a24c933df88a",
+        "frontend/src/ui.tsx": "1a21ea85677d95526b5e3db10bc2022f0432997835a0ae8a84e5c2ce8e02395f",
+        "frontend/src/workspace.tsx": "af1981b6afcd42464e150ab8a4a5b5a6a985c54501547db9f2d40026c7621b51",
+        "frontend/src/workstation.css": "bbaaad2d996b00c91e297eaf0637343ea1c23a88cdb188061be5307d2fd64c86",
+        "frontend/tools/market-browser.mjs": "625cc47fe6f2aee0eb533a67c9e1bc82e886c2317172b44b7c5b4fe90799bed5",
+        "frontend/tools/market.test.mjs": "e3896e9b625d68f665ff9393d0033c779dd271d49ee5600d51bb956a61866069",
+        "frontend/tools/package_enterprise.py": "465570c1dbe1a3d04a1c24828c33b4d15e14050270c48d7f75e062f6631867db",
+        "frontend/tools/package_market_rc.py": "d96df44e88fbd1dbfa3a5af8126ec9e33887e989bec6149001502bfeef1782ff",
+        "frontend/tools/parity.test.mjs": "dbac92bf027034bd9881bbf09bf68e3ee8668ee59ca5f77fba0087dbe832644a",
+        "frontend/tools/rebuild_market_rc.sh": "2cda38f171718ef053efd8e05764bbd47b72c94cf47a429bdd3f6dfc6b968e17",
+        "frontend/tools/research_projection.py": "bc020b674b2c0a3e4d4d1e0cee8a8a3d53ff647f20aaac4f418fa4b0f9b7c953",
+        "frontend/tools/review.mjs": "75abcf372357051806269fe91a235f6ac4270f5c940b997a1c23ccb5d0189cfc",
+        "frontend/tools/site.mjs": "3bc63ae8e5ea86bb2826660792a4c297c4682e13ad8ccad9f1766c1d9de34c86",
+        "frontend/tools/stage.py": "c95dbfff7be64c8879126898f94ea472c2fab3b790dd308ad6760b4c352a32ff",
+        "frontend/tools/verify_distribution.py": "407bb09c98727fdbfe4933d0104f543df2cad7e0d5d8ce58e4667dae2519860f",
+        "frontend/tools/verify_market.py": "368e2289a30a86076063c3f8740755b32d15f9c33111a14f191f6f0873bc1c7a",
+        "frontend/tools/workstation-review.mjs": "faf328d2b5cf1f1b96822ce5e266f6344182e66198d01947cbabfdac5bce7238",
+        "frontend/tsconfig.json": "6919b11f79c5ae2ae1df734334d1d78406d8582f274dc501b4bac625db4c4e90",
+        "frontend/vite.config.ts": "29cca458701641a6758d2a3434aa537f98f26d9453ad5979bd4aa64d3ea76adf",
+        "market_data/__init__.py": "f9f4fb976178c7d01f432fa86d5656a656f4422eb8e398f957415d7934be891c",
+        "market_data/__main__.py": "953bb5e1fc3c54f29164c6315c6af92ff7842121a8a7b5012e85aa6b1dd9d0e1",
+        "market_data/adapters.py": "9c220f06d9db01d710466374c4ab5dc321e49e0f15df060b2720f72d72a2cac4",
+        "market_data/agriculture.py": "0a30ef7824f4c3b4c2e067c8d651fa9db59a8bb774767c92b3831f32c94a5049",
+        "market_data/approved/NOTICE.txt": "ced6d885d516d5de34be64b454662a5773204a84394df2b6c4a97d71794f901b",
+        "market_data/approved/agriculture-f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998.json": "f362304e7254c46de796efbe07464db5cd4ac980667fd118fd8b46b5b234d998",
+        "market_data/approved/manifest.json": "e7543155a9ae5224c665e96f35c93e708c675bd48b7505d986f72d30f350579f",
+        "market_data/approved/ptax-391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901.json": "391177531a43148d3c8f62629d9e9991488090c4c2333b4a066a484aa6940901",
+        "market_data/approved/survey-9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd.json": "9c9b2873b84201443bfc670b5d6e342afe03bd6014a6ef58c7ee288846cd66cd",
+        "market_data/registry.py": "4aa450d1e6db806f4c4036f7691bf375c8ebde413022b5e0e7cd9418a6d4897b",
+        "market_data/snapshot.py": "313c469fabff81655deb538fae49d8e522d6fdeb5131f826ab1057eec81c507f",
+        "pyproject.toml": "7b04771f5f9f7f1c1b4711cc7cbd7bd49fdf537d920d7e493e3295b08e039392",
+        "requirements-benchmark.txt": "8d6e991dc4a4b7ad42f10e929a7b4837527155ba03bcb3fb0721b957507da3a4",
+        "requirements-industrial.txt": "bd91a0c0adf9a8ccc1172de3c6004ff418fc67a05bc96b2b6031c41870a686c7",
+        "src/supply_optimizer/__init__.py": "0a8b646424bfa177bcb881614301b173e4c212d12f38b95c1f0101839bf3a9e4",
+        "src/supply_optimizer/artifacts.py": "bd58c9b49eda657b0c9ea20e4592b65452ee4d46e0c60eae2b354359ec20a130",
+        "src/supply_optimizer/cli.py": "00da8524cb13e6752933c892b28f6188ec2c23347636e4e9ac9dee5122985535",
+        "src/supply_optimizer/data.py": "7658f369fae8e5633b2fe41f7b95d74bd7d1f42e3b1f207bfaf55f2f3c05fdf8",
+        "src/supply_optimizer/industrial/__init__.py": "af3852b1dd4cf1525ad6674ccd5148ec865cf84e64be6292ef9e702ed733f055",
+        "src/supply_optimizer/industrial/__main__.py": "50dabf18330fa9d634ec05407166f8d6424750a3242680d0496c7a8c30b36806",
+        "src/supply_optimizer/industrial/backtest.py": "18dc06b35bd2815cf2d9e6dc9ee13b4c23f22f77d0faabf497c209e0ffd5832c",
+        "src/supply_optimizer/industrial/flexibility.py": "b2f6264d4a70365d71efd8744db9633a210cbc6fbcdb38f58888306cbcd1ecce",
+        "src/supply_optimizer/industrial/retail.py": "94193739559920b5c4e392d7d1d032b06287397d6cca99e578cad18a526d9d0f",
+        "src/supply_optimizer/industrial/sensitivity_integrity.py": "6ff4b99187690b21e115980a90179cb0e39a5d38124e888befadf94a085ad2f4",
+        "src/supply_optimizer/industrial/sources.py": "b2673f50a130c32f4e5254f1a4e67db07404fd2fa073b254e5ec67f5cf3ac8be",
+        "src/supply_optimizer/industrial/study.py": "f352d3afbaf020b60f6286e34fee45a197b7425164130743cbce7131932224df",
+        "src/supply_optimizer/industrial/study_checkpoint.py": "92739187f0ea45e17cbbd6bf6327efd0dfb16e9da4670ae8e6581bbcab58a167",
+        "src/supply_optimizer/industrial/study_design.py": "c44185b342b15b58191439043d6e280a4a244cdd0052928589ff9c9d3f7bf202",
+        "src/supply_optimizer/industrial/trigeiro.py": "289020964895103a2b9968ed14ab4e292c7b19d6ad49c475f2ebec79a8ca310b",
+        "src/supply_optimizer/industrial/workflow.py": "09389b69ca44b5cefd3732f65eb1c8680a237b0351fbc3c82d32d70b165f11c6",
+        "src/supply_optimizer/model.py": "fdab62a95ef498c17b8e36eae673ef857a9e7052e4533f6b1da3ae6c481c06b7",
+        "src/supply_optimizer/numerics.py": "407e9b515ae5be59c376d590200df3820809009f55f3343b8b0bb85db997578d",
+        "src/supply_optimizer/primal.py": "77e002017a712422f358622245bd09997bbee88f2d333efb438b8a2ae0f6d571",
+        "src/supply_optimizer/prospective/__init__.py": "5b11a803b3a7cb962e1c4a1408f6d4ba62d858980993189310136faf633046fb",
+        "src/supply_optimizer/prospective/checkpoint.py": "9964d1907c82ae539c6d69ed6ae0c0a0f87b43ef308e9f48b65e594e3fd30ef2",
+        "src/supply_optimizer/prospective/cli.py": "5d991bfd15b69df35036d15fd7c423d54f905a85e076310cf9d33280f2d9129c",
+        "src/supply_optimizer/prospective/environment.py": "4f01f106ea5a432053722d5b3b02446900eaf23ce0c77e0062d04dc065d2c6e0",
+        "src/supply_optimizer/prospective/evaluation.py": "2de6e523b8c5db9fd9ec6bd11442f7f84b2bc35d7f7033c5f96f99434ce81667",
+        "src/supply_optimizer/prospective/forecasting.py": "5de47be71d1a2894d8a3cc2ce02418a327467639a59475940300ec8b9ea42643",
+        "src/supply_optimizer/prospective/heuristic.py": "d0846a9375e5b4d3596492543ef3b41f19d0c42997eca78be56926f655c36620",
+        "src/supply_optimizer/prospective/information.py": "8241e3713d2cb96f55336875a30c81be2677ea9e6dc35883a9f865f315c5874f",
+        "src/supply_optimizer/prospective/planning.py": "3bed0120a72b2bbdcf6db4ed7d1fb2ae0e9f316d4c4a007c5fad593e3a71992d",
+        "src/supply_optimizer/prospective/policies.py": "b873fee9d68113ed41d3f3e2799f02f9c770effac93afcd00365c295e91fcf83",
+        "src/supply_optimizer/prospective/protection.py": "c563253de349ef33f7851b50cf1b23458867d101ff594ed1ae82f3addd3a8df5",
+        "src/supply_optimizer/prospective/reports.py": "0a0c1b73eed427b9bde5945089caa5e4709701d6d0a6bce42fe7832637547c56",
+        "src/supply_optimizer/prospective/settlement.py": "df54d88b5a9d2a270901ea832e1c6236333fdf1b1353178a08d471efbecd9357",
+        "src/supply_optimizer/prospective/simulation.py": "bd759d6e5a42ee2cc725aa992b15a55de5337ddd8bdfd95578176147c343e65c",
+        "src/supply_optimizer/prospective/state.py": "61e361f9d09b37a53d69d16d5b5125e34c08359c5dd025705445f528776b9d54",
+        "src/supply_optimizer/prospective/validation.py": "f7e08be6e3f498a44ae40dc1185e5290bfc71085f5b006291b9171764374c717",
+        "src/supply_optimizer/service.py": "2358d6798dbe2ea44657c73399b7d5f949176a616e3f0bed302639cc7e9708fb",
+        "src/supply_optimizer/solver.py": "26a22497cbba3064e3ba6fdbc0a0c7c78426c5a34e8fd56d7e2dab39b92b0b38",
+        "src/supply_optimizer/validation.py": "65a782390c23ec09eac3ee3fef80becf55f5e01f3352e85365a920f9aee150a2",
+        "tests/test_mandatory_service.py": "94e01fbdadc714d0108624081189d817dd99406fbc8f9c74546fe5792ebb428b",
+        "tests/test_market_data.py": "64cc266d27a2550e54bd220d031654717f8f539f1dbd10d6e5d7f15d61a6757b",
+        "tests/test_service_semantics.py": "d6cd86d7b8e7e85b0de738ca10f41622144bdc9993ef1e7bee943062f3ba3936"
+      },
+      "members": 196,
+      "sha256": "de32ef5b34483ef84c7dae4720c0599b4eb2a150f30a8dd9ca20cca6fc74a339"
+    }
+  ],
+  "snapshot_manifest_sha256": "e7543155a9ae5224c665e96f35c93e708c675bd48b7505d986f72d30f350579f",
+  "zip_encoding": "ZIP_STORED"
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.2
+
+- Keep several navigation groups expanded across pages and reloads, move the collapse control into the sidebar header and align the header heights.
+- Show comparison bars on shared, labeled scales with explicit units, mark the CVaR requirement as a reference, and remove a redundant WAPE table bar.
+- Keep the 22 routes, eight qualified market series, two cost scenarios, frozen evidence and the February and December 2027 PTAX block.
+
 ## v0.6.1
 
 - Refine the planning workstation interface. Decorative status indicators, mechanical link arrows and repeated separators are removed, and the navigation groups are renamed Demand Forecasting, Decision Analysis and Market Analysis.

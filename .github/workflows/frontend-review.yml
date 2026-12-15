@@ -55,5 +55,5 @@ jobs:
           test -z "$(find . -type l -print -quit)"
           sha256sum --strict --check ../SITE-SHA256SUMS
           diff -u <(cut -c 67- ../SITE-SHA256SUMS | LC_ALL=C sort) <(find . -type f -printf '%P\n' | LC_ALL=C sort)
-          python -c 'import json; r = json.load(open("RELEASE.json")); assert r["application_version"] == "v0.6.1" and r["status"] == "stable"'
-          cmp RELEASE.json ../release/v0.6.1/RELEASE.json
+          python -c 'import json; r = json.load(open("RELEASE.json")); assert r["application_version"] == "v0.6.2" and r["status"] == "stable"'
+          cmp RELEASE.json ../release/v0.6.2/RELEASE.json

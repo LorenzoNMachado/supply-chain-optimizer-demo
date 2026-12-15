@@ -1,0 +1,13 @@
+{
+  "application_version": "v0.6.2",
+  "status": "stable",
+  "product": "research-grade decision-support prototype",
+  "dependency_envelope": {
+    "node": "22.22.2",
+    "python": "3.13.7"
+  },
+  "evidence_version": "0.3.0",
+  "evidence_manifest_sha256": "61047b5ff96bb4d5eec42c147742978f6ef27f4dd59a887836a25d02505245ec",
+  "archived_evidence_manifest_sha256": "14d18afb2f053a312c7831e7779c8529c2354acfdf4519aa1560f48b49828360",
+  "research_projection_sha256": "df99f3d8f45bf002d578c613eecdec4672bd358ebf8ee8462e1f9581f056257a"
+}
